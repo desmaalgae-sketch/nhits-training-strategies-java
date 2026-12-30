@@ -1,0 +1,17 @@
+{
+ "nama": "skala_standard_global_lr_s202",
+ "strategi": "global",
+ "seed": 202,
+ "scaler": "standard",
+ "val_size": 0,
+ "hp": {
+  "input_size": 30,
+  "learning_rate": 0.0003,
+  "max_steps": 1000
+ },
+ "detik_latih": 119.76281642913818,
+ "detik_ramal": 0.5295314788818359,
+ "mase": 1.01198100487097,
+ "selesai": "2026-12-23 05:39:19",
+ "varian": "lr"
+}

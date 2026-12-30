@@ -1,0 +1,17 @@
+{
+ "nama": "silang_lokal_cfg_per_komoditas_s303",
+ "strategi": "lokal",
+ "seed": 303,
+ "scaler": "identity",
+ "val_size": 0,
+ "hp": {
+  "input_size": 30,
+  "learning_rate": 0.0008706201830701734,
+  "max_steps": 500
+ },
+ "detik_latih": 1374.185821056366,
+ "detik_ramal": 8.565098762512207,
+ "mase": 0.9699148660136515,
+ "selesai": "2026-12-22 19:48:08",
+ "konfigurasi": "cfg_per_komoditas"
+}

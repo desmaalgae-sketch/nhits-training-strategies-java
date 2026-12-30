@@ -1,0 +1,17 @@
+{
+ "nama": "skala_standard_per_wilayah_lr_s303",
+ "strategi": "per_wilayah",
+ "seed": 303,
+ "scaler": "standard",
+ "val_size": 0,
+ "hp": {
+  "input_size": 30,
+  "learning_rate": 0.0001,
+  "max_steps": 1000
+ },
+ "detik_latih": 679.4520287513733,
+ "detik_ramal": 2.1430680751800537,
+ "mase": 1.0788669469342163,
+ "selesai": "2026-12-23 07:17:42",
+ "varian": "lr"
+}

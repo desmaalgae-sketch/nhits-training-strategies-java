@@ -1,0 +1,17 @@
+{
+ "nama": "silang_per_komoditas_bersama_s202",
+ "strategi": "per_komoditas",
+ "seed": 202,
+ "scaler": "identity",
+ "val_size": 0,
+ "hp": {
+  "input_size": 120,
+  "learning_rate": 0.0004844219648695,
+  "max_steps": 1000
+ },
+ "detik_latih": 513.353554725647,
+ "detik_ramal": 1.478980302810669,
+ "mase": 1.0398129444411148,
+ "selesai": "2026-12-21 06:00:02",
+ "konfigurasi": "bersama"
+}

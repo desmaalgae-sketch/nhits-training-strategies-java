@@ -1,0 +1,34 @@
+{
+ "nama": "ulang_lokal_s202",
+ "strategi": "lokal",
+ "seed": 202,
+ "scaler": "identity",
+ "val_size": 0,
+ "hp": {
+  "input_size": 10,
+  "learning_rate": 0.00012961604128591424,
+  "max_steps": 1000,
+  "mlp_units": [
+   [
+    512,
+    512
+   ],
+   [
+    512,
+    512
+   ],
+   [
+    512,
+    512
+   ]
+  ],
+  "dropout_prob_theta": 0.11028750078762085,
+  "optimizer_kwargs": {
+   "weight_decay": 0.00021182065041491438
+  }
+ },
+ "detik_latih": 4486.819130182266,
+ "detik_ramal": 7.69753885269165,
+ "mase": 0.8814006832584423,
+ "selesai": "2026-12-24 06:47:58"
+}

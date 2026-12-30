@@ -1,0 +1,17 @@
+{
+ "nama": "silang_per_wilayah_cfg_per_komoditas_s101",
+ "strategi": "per_wilayah",
+ "seed": 101,
+ "scaler": "identity",
+ "val_size": 0,
+ "hp": {
+  "input_size": 30,
+  "learning_rate": 0.0008706201830701734,
+  "max_steps": 500
+ },
+ "detik_latih": 344.45737051963806,
+ "detik_ramal": 2.136052370071411,
+ "mase": 1.0403325850725553,
+ "selesai": "2026-12-22 14:46:13",
+ "konfigurasi": "cfg_per_komoditas"
+}

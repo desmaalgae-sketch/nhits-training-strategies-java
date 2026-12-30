@@ -1,0 +1,17 @@
+{
+ "nama": "silang_per_wilayah_cfg_per_wilayah_s303",
+ "strategi": "per_wilayah",
+ "seed": 303,
+ "scaler": "identity",
+ "val_size": 0,
+ "hp": {
+  "input_size": 30,
+  "learning_rate": 0.0003330586354058584,
+  "max_steps": 1000
+ },
+ "detik_latih": 1116.3817558288574,
+ "detik_ramal": 3.2840983867645264,
+ "mase": 1.0055116348761313,
+ "selesai": "2026-12-22 01:28:22",
+ "konfigurasi": "cfg_per_wilayah"
+}

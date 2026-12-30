@@ -1,0 +1,17 @@
+{
+ "nama": "silang_global_bersama_s101",
+ "strategi": "global",
+ "seed": 101,
+ "scaler": "identity",
+ "val_size": 0,
+ "hp": {
+  "input_size": 120,
+  "learning_rate": 0.0004844219648695,
+  "max_steps": 1000
+ },
+ "detik_latih": 176.18769478797913,
+ "detik_ramal": 0.5665493011474609,
+ "mase": 1.060939921253154,
+ "selesai": "2026-12-21 02:44:20",
+ "konfigurasi": "bersama"
+}

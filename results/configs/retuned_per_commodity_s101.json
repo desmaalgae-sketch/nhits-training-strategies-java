@@ -1,0 +1,34 @@
+{
+ "nama": "ulang_per_komoditas_s101",
+ "strategi": "per_komoditas",
+ "seed": 101,
+ "scaler": "identity",
+ "val_size": 0,
+ "hp": {
+  "input_size": 5,
+  "learning_rate": 0.00019198785425603867,
+  "max_steps": 1000,
+  "mlp_units": [
+   [
+    128,
+    128
+   ],
+   [
+    128,
+    128
+   ],
+   [
+    128,
+    128
+   ]
+  ],
+  "dropout_prob_theta": 0.1115396326830073,
+  "optimizer_kwargs": {
+   "weight_decay": 0.000727202282571416
+  }
+ },
+ "detik_latih": 160.19462728500366,
+ "detik_ramal": 1.401205062866211,
+ "mase": 0.8701409603916571,
+ "selesai": "2026-12-24 04:04:38"
+}

@@ -1,0 +1,17 @@
+{
+ "nama": "skala_log_per_wilayah_lr_s202",
+ "strategi": "per_wilayah",
+ "seed": 202,
+ "scaler": "log",
+ "val_size": 0,
+ "hp": {
+  "input_size": 30,
+  "learning_rate": 0.003,
+  "max_steps": 1000
+ },
+ "detik_latih": 667.2924900054932,
+ "detik_ramal": 2.125499963760376,
+ "mase": 0.9730996182686814,
+ "selesai": "2026-12-23 06:43:26",
+ "varian": "lr"
+}

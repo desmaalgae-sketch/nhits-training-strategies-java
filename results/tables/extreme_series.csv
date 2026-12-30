@@ -1,0 +1,157 @@
+run,unique_id,mase,mape,n_extreme
+nhits_local_cfg-local_s303,DKI Jakarta|Beras Kualitas Medium I,1440.5200919459808,318.58567193461744,210
+nhits_per_commodity_cfg-local_s202,DI Yogyakarta|Beras Kualitas Medium I,51.67507659132653,9.26036652052217,0
+nhits_per_commodity_cfg-local_s202,Jawa Barat|Beras Kualitas Medium I,48.042390890565166,9.210857897100903,0
+nhits_per_commodity_cfg-local_s202,DKI Jakarta|Beras Kualitas Medium I,41.71147224510795,9.229885660673444,0
+nhits_per_commodity_cfg-local_s202,Banten|Beras Kualitas Medium I,33.10041521829855,9.014873723787371,0
+nhits_per_commodity_cfg-local_s202,Jawa Tengah|Beras Kualitas Medium I,30.798385244441214,9.214828620936666,0
+nhits_local_cfg-local_s303,Banten|Cabai Merah Keriting,30.567085482936506,340.3248968060813,192
+nhits_per_commodity_cfg-local_s202,Jawa Timur|Beras Kualitas Medium I,26.37843218272602,9.179856043823737,0
+nhits_local_cfg-local_s202,Banten|Beras Kualitas Medium I,12.325603975601926,3.353583835034835,0
+nhits_local_cfg-local_s42,Jawa Barat|Beras Kualitas Medium I,12.052697275153765,2.2976952329218667,0
+nhits_per_region_cfg-local_s202,Jawa Timur|Beras Kualitas Medium I,6.6445168018729746,2.3108844754289355,0
+nhits_per_region_cfg-local_s202,DKI Jakarta|Beras Kualitas Medium I,5.850541904271935,1.294067963593067,0
+nhits_per_region_cfg-local_s202,Jawa Tengah|Beras Kualitas Medium I,4.996104560892312,1.49356674837686,0
+scaler-log_global_own-lr_s101,DI Yogyakarta|Beras Kualitas Medium I,4.376390404117298,0.7823911762097389,0
+scaler-log_global_own-lr_s101,Jawa Barat|Beras Kualitas Medium I,4.311756597327369,0.8258705371173385,0
+scaler-log_global_own-lr_s101,DKI Jakarta|Beras Kualitas Medium I,3.698510697552874,0.8177502727578795,0
+nhits_per_region_cfg-local_s202,Jawa Barat|Beras Kualitas Medium I,3.4529273744922815,0.661016089338255,0
+nhits_per_region_cfg-local_s101,Banten|Beras Kualitas Medium I,3.126068861316214,0.8534197919230333,0
+nhits_global_cfg-per_commodity_s303,DI Yogyakarta|Beras Kualitas Medium I,3.0993781520408166,0.554344132941031,0
+scaler-log_global_own-lr_s101,Banten|Beras Kualitas Medium I,3.0339558320588185,0.823638942631185,0
+nhits_local_cfg-local_s303,Jawa Timur|Cabai Rawit Merah,2.310673066807497,21.58251293154679,8
+nhits_local_cfg-global_s101,Jawa Tengah|Cabai Rawit Merah,2.176645376763091,17.832812595423,1
+nhits_local_cfg-global_s404,Jawa Tengah|Cabai Rawit Merah,2.166440010607945,18.114382309997673,5
+nhits_local_cfg-global_s303,Jawa Tengah|Cabai Rawit Merah,2.0789894790960566,16.764440109821308,9
+nhits_local_cfg-local_s42,Jawa Timur|Cabai Rawit Merah,2.0738573020717412,19.907289860714783,9
+nhits_local_cfg-global_s202,Jawa Tengah|Cabai Rawit Merah,2.0014481713603645,16.481864085216383,3
+nhits_local_cfg-local_s303,DI Yogyakarta|Cabai Rawit Merah,1.9835866693607491,17.319278917592424,5
+nhits_local_cfg-local_s101,DI Yogyakarta|Cabai Rawit Merah,1.9346391991233869,16.431864477208965,1
+scaler-standard_per_region_own-lr_s404,Jawa Timur|Cabai Rawit Merah,1.9105981334933964,16.30593139858576,8
+scaler-standard_per_region_own-lr_s404,Jawa Tengah|Cabai Rawit Merah,1.9088693757797222,15.941654784918457,6
+nhits_local_cfg-global_s101,Jawa Barat|Cabai Rawit Merah,1.8970232336742359,13.620002151429823,2
+nhits_local_cfg-per_region_s202,Jawa Tengah|Cabai Rawit Merah,1.895504042983986,15.370898409883148,1
+nhits_local_cfg-global_s303,Jawa Timur|Cabai Rawit Merah,1.8930776477938762,17.65690035773374,3
+nhits_local_cfg-global_s42,Jawa Timur|Cabai Rawit Merah,1.8920659564288826,16.643554590083404,6
+nhits_local_cfg-global_s202,DI Yogyakarta|Cabai Rawit Merah,1.8749014855458088,16.200564237317607,1
+scaler-standard_per_region_own-lr_s202,Jawa Timur|Cabai Rawit Merah,1.8699353703914534,16.253904598512808,11
+nhits_local_cfg-local_s101,Jawa Timur|Cabai Rawit Merah,1.8525784567462869,17.749216647106838,4
+nhits_local_cfg-global_s101,Jawa Timur|Cabai Rawit Merah,1.8411919797576521,16.32427915117755,6
+nhits_local_cfg-per_commodity_s303,Jawa Tengah|Cabai Rawit Merah,1.8315540759228763,15.028404968336117,7
+scaler-standard_per_region_own-lr_s303,Jawa Timur|Cabai Rawit Merah,1.8175439609172477,16.016569116458065,3
+scaler-standard_per_region_own-lr_s101,Jawa Timur|Cabai Rawit Merah,1.8008526410553678,15.970882303307267,8
+nhits_local_cfg-per_region_s101,Jawa Tengah|Cabai Rawit Merah,1.7816707892667967,14.687068479538775,2
+scaler-standard_per_region_own-lr_s42,Jawa Timur|Cabai Rawit Merah,1.780020970633694,15.188147493542427,11
+scaler-standard_per_region_own-lr_s202,Jawa Tengah|Cabai Rawit Merah,1.7741006494875557,14.551029371001395,5
+nhits_per_region_cfg-global_s202,Jawa Tengah|Cabai Rawit Merah,1.7371655506302943,13.98173607958926,3
+nhits_local_cfg-shared_s202,Jawa Timur|Cabai Rawit Merah,1.7335160818086504,15.699442144212483,4
+nhits_per_region_cfg-global_s42,Jawa Tengah|Cabai Rawit Merah,1.7295618450920724,14.232681660281779,4
+scaler-standard_per_region_own-lr_s303,DKI Jakarta|Cabai Rawit Merah,1.7211339271960462,13.538621558121681,5
+nhits_local_cfg-local_s42,DI Yogyakarta|Cabai Rawit Merah,1.7178529615674778,14.54670811820226,6
+nhits_per_commodity_cfg-local_s101,Jawa Tengah|Cabai Rawit Merah,1.7010411021940792,14.459525788270412,2
+nhits_local_cfg-global_s202,Jawa Timur|Cabai Rawit Merah,1.6954233058972825,15.443761710998796,2
+scaler-standard_per_region_reselected-lr_s101,Jawa Tengah|Cabai Rawit Merah,1.6810133448737257,14.132457498116082,5
+nhits_local_cfg-per_commodity_s202,Jawa Tengah|Cabai Rawit Merah,1.6769404003696817,13.68278577071961,1
+nhits_local_cfg-global_s101,Banten|Cabai Rawit Merah,1.6767319157187293,14.594740121471132,3
+scaler-standard_per_region_own-lr_s42,DKI Jakarta|Cabai Rawit Merah,1.6687206388720939,13.235844271110597,4
+scaler-standard_per_region_reselected-lr_s404,DI Yogyakarta|Cabai Rawit Merah,1.6595027708862136,13.969447756681168,6
+scaler-standard_per_region_reselected-lr_s303,Jawa Timur|Cabai Rawit Merah,1.6588952178204188,14.359886380859262,3
+scaler-standard_per_region_reselected-lr_s303,DI Yogyakarta|Cabai Rawit Merah,1.6553688367158816,13.688187941801408,7
+scaler-standard_per_region_reselected-lr_s404,Jawa Tengah|Cabai Rawit Merah,1.6534638797727277,13.730555309314525,6
+scaler-standard_per_region_own-lr_s101,DKI Jakarta|Cabai Rawit Merah,1.652050158299875,13.072853133806753,4
+scaler-standard_per_region_reselected-lr_s101,Jawa Timur|Cabai Rawit Merah,1.650991312637579,14.184875839826223,3
+nhits_local_cfg-local_s202,DI Yogyakarta|Cabai Rawit Merah,1.6404362347988584,13.980794401312949,2
+nhits_per_commodity_cfg-local_s101,DI Yogyakarta|Cabai Rawit Merah,1.6389500169894582,13.582355738027783,3
+nhits_local_cfg-local_s202,Jawa Barat|Cabai Rawit Merah,1.6359280653085497,11.348214040439641,2
+nhits_local_cfg-per_commodity_s404,Jawa Tengah|Cabai Rawit Merah,1.6351748160740316,13.508514708794339,1
+nhits_per_commodity_cfg-global_s303,DI Yogyakarta|Cabai Rawit Merah,1.6338660183667881,13.638361102608055,2
+scaler-standard_per_commodity_own-lr_s303,DI Yogyakarta|Cabai Rawit Merah,1.6286621986798198,13.3722214723589,3
+scaler-standard_per_region_reselected-lr_s202,Jawa Timur|Cabai Rawit Merah,1.627221704980297,13.92689575781634,1
+scaler-standard_per_region_reselected-lr_s101,DI Yogyakarta|Cabai Rawit Merah,1.6248108517780346,13.340223063309027,6
+scaler-standard_per_commodity_own-lr_s404,Jawa Tengah|Cabai Rawit Merah,1.6187766512860855,13.241064336133922,2
+nhits_local_cfg-shared_s404,Jawa Timur|Cabai Rawit Merah,1.6168517634172612,14.636803182153077,5
+nhits_local_cfg-per_commodity_s42,DI Yogyakarta|Cabai Rawit Merah,1.6102719159948398,13.473304108878953,2
+scaler-standard_per_region_reselected-lr_s42,Jawa Tengah|Cabai Rawit Merah,1.608943382787477,13.375659485138002,3
+scaler-standard_per_region_reselected-lr_s202,Jawa Tengah|Cabai Rawit Merah,1.6055998577767374,13.182223491135456,6
+scaler-standard_global_own-lr_s404,Jawa Timur|Cabai Rawit Merah,1.601379670857993,14.543253346016373,4
+scaler-standard_per_region_reselected-lr_s42,DI Yogyakarta|Cabai Rawit Merah,1.600468311460651,12.952795758842583,6
+scaler-standard_per_commodity_reselected-lr_s101,DI Yogyakarta|Cabai Rawit Merah,1.5974001663532205,12.713203898648482,6
+scaler-standard_per_region_reselected-lr_s404,Jawa Timur|Cabai Rawit Merah,1.5951710437576854,13.650126952491231,3
+scaler-standard_per_commodity_reselected-lr_s101,Jawa Timur|Cabai Rawit Merah,1.593862622034952,13.895654260895292,5
+scaler-standard_per_region_reselected-lr_s42,Jawa Timur|Cabai Rawit Merah,1.5922640530783447,13.467485295940604,3
+nhits_per_commodity_cfg-local_s101,Jawa Timur|Cabai Rawit Merah,1.5865708447818434,14.418863757027221,5
+scaler-standard_per_commodity_reselected-lr_s404,Jawa Timur|Cabai Rawit Merah,1.5865444585094455,14.222914326489121,4
+scaler-standard_per_region_own-lr_s303,Jawa Tengah|Cabai Rawit Merah,1.5829829143003051,13.195763628290717,5
+nhits_local_cfg-global_s303,DKI Jakarta|Cabai Rawit Merah,1.5818793305985603,12.049247024370064,2
+scaler-standard_per_commodity_reselected-lr_s202,DI Yogyakarta|Cabai Rawit Merah,1.581872662605616,12.679492429845617,6
+scaler-standard_per_region_own-lr_s404,DKI Jakarta|Cabai Rawit Merah,1.5800643755747172,12.526030219684237,5
+nhits_per_region_cfg-global_s101,Jawa Tengah|Cabai Rawit Merah,1.5754123589375486,12.547198491929759,4
+nhits_local_cfg-shared_s101,Jawa Timur|Cabai Rawit Merah,1.5743043877184502,14.329177470332883,6
+retuned_local_s101,Jawa Tengah|Cabai Rawit Merah,1.5661360992856073,13.499858870398679,6
+retuned_local_s202,Jawa Tengah|Cabai Rawit Merah,1.563654456232001,13.450489643241031,6
+retuned_local_s303,Jawa Tengah|Cabai Rawit Merah,1.5534110398413588,13.273653229003877,6
+scaler-standard_per_commodity_reselected-lr_s404,DI Yogyakarta|Cabai Rawit Merah,1.5404757340725324,12.640058512617244,5
+scaler-standard_per_commodity_reselected-lr_s42,DI Yogyakarta|Cabai Rawit Merah,1.53985816525327,12.39604607610541,4
+scaler-standard_per_commodity_reselected-lr_s101,Jawa Tengah|Cabai Rawit Merah,1.5379947224085693,12.341777322470985,3
+scaler-standard_per_region_reselected-lr_s202,DI Yogyakarta|Cabai Rawit Merah,1.5346649140352535,12.946479440456777,6
+scaler-standard_per_commodity_reselected-lr_s202,Jawa Timur|Cabai Rawit Merah,1.529397209901107,13.39997501337175,5
+scaler-standard_per_commodity_reselected-lr_s303,DI Yogyakarta|Cabai Rawit Merah,1.524978638839504,12.249415306137447,6
+scaler-standard_per_region_reselected-lr_s303,Jawa Tengah|Cabai Rawit Merah,1.5207620154945287,12.556597511900392,3
+nhits_per_region_cfg-per_commodity_s202,Jawa Tengah|Cabai Rawit Merah,1.5202443392801896,12.54812301807556,1
+scaler-standard_per_region_own-lr_s202,DKI Jakarta|Cabai Rawit Merah,1.5102129476342603,11.948968685005903,5
+nhits_local_cfg-per_region_s202,DKI Jakarta|Cabai Rawit Merah,1.5030121141610282,12.10697404377392,2
+nhits_per_region_cfg-local_s42,Jawa Timur|Cabai Rawit Merah,1.5009426295239054,13.395189660738609,7
+scaler-standard_per_commodity_reselected-lr_s42,Jawa Timur|Cabai Rawit Merah,1.4987067807526027,13.07494730082498,5
+nhits_local_cfg-per_region_s101,Jawa Barat|Cabai Rawit Merah,1.4948304475413146,10.512340909961368,1
+retuned_local_s42,Jawa Tengah|Cabai Rawit Merah,1.4945666936333444,12.819106653446301,2
+retuned_local_s404,Jawa Tengah|Cabai Rawit Merah,1.4944363908127225,12.88400714397058,4
+scaler-standard_per_commodity_reselected-lr_s202,Jawa Tengah|Cabai Rawit Merah,1.4934023581660048,12.077780258651806,4
+scaler-standard_per_commodity_own-lr_s404,DI Yogyakarta|Cabai Rawit Merah,1.4900531397236494,12.099410683540897,4
+scaler-standard_global_own-lr_s101,DI Yogyakarta|Cabai Rawit Merah,1.4897469096856653,11.871284800113106,3
+nhits_local_cfg-per_commodity_s42,Jawa Barat|Cabai Rawit Merah,1.485279707926515,10.390478383139603,2
+nhits_per_commodity_cfg-per_commodity_s404,Jawa Tengah|Cabai Rawit Merah,1.483233724203238,12.199805325473143,1
+nhits_local_cfg-per_region_s404,Jawa Barat|Cabai Rawit Merah,1.4774804195053057,10.594305136029623,3
+scaler-standard_per_commodity_reselected-lr_s303,Jawa Timur|Cabai Rawit Merah,1.475847067209244,13.023390668749142,5
+scaler-standard_per_commodity_own-lr_s202,DI Yogyakarta|Cabai Rawit Merah,1.4739084098416908,12.086974862156882,2
+nhits_per_commodity_cfg-global_s101,DI Yogyakarta|Cabai Rawit Merah,1.4725480229435401,12.3916980856517,1
+nhits_per_commodity_cfg-global_s42,DI Yogyakarta|Cabai Rawit Merah,1.4692281571016774,12.526079786700494,1
+scaler-standard_per_commodity_own-lr_s42,Jawa Tengah|Cabai Rawit Merah,1.4674654336152484,12.157113325674718,3
+nhits_local_cfg-per_region_s303,Jawa Barat|Cabai Rawit Merah,1.4672298104959707,10.67257576537984,1
+nhits_per_region_cfg-global_s202,DI Yogyakarta|Cabai Rawit Merah,1.4654840655977217,12.107049618919834,2
+scaler-standard_global_own-lr_s42,Jawa Timur|Cabai Rawit Merah,1.461273642622421,13.33206715881111,2
+scaler-standard_per_commodity_reselected-lr_s303,Jawa Tengah|Cabai Rawit Merah,1.461207658760586,11.883418224371818,4
+scaler-standard_per_commodity_reselected-lr_s42,Jawa Tengah|Cabai Rawit Merah,1.4496400507035982,11.769597793158464,2
+nhits_per_commodity_cfg-per_commodity_s101,Jawa Tengah|Cabai Rawit Merah,1.4489661889881686,11.926033442868379,1
+nhits_local_cfg-shared_s404,Jawa Tengah|Cabai Rawit Merah,1.4474203278566664,12.186546873444987,4
+nhits_per_commodity_cfg-global_s404,DI Yogyakarta|Cabai Rawit Merah,1.445070258399978,11.958690335218947,2
+baseline_arima,Jawa Tengah|Cabai Rawit Merah,1.4386125197361577,12.433251029799502,7
+baseline_arima_refit,Jawa Tengah|Cabai Rawit Merah,1.4366448926472555,12.387296459086322,7
+scaler-standard_per_region_reselected-lr_s404,DKI Jakarta|Cabai Rawit Merah,1.4301472102349782,11.200379412360029,4
+nhits_local_cfg-shared_s101,Jawa Tengah|Cabai Rawit Merah,1.429589843179178,12.181690890357922,7
+scaler-standard_per_commodity_own-lr_s42,Jawa Timur|Cabai Rawit Merah,1.426700878844541,12.582279972842974,1
+nhits_local_cfg-shared_s303,Jawa Tengah|Cabai Rawit Merah,1.4217899474446551,12.19439485374533,4
+nhits_global_cfg-global_s303,DI Yogyakarta|Cabai Rawit Merah,1.4216709437721857,11.594323077006718,1
+nhits_local_cfg-local_s404,Jawa Tengah|Cabai Rawit Merah,1.4196685813917695,12.845695359688927,4
+scaler-standard_global_own-lr_s303,DKI Jakarta|Cabai Rawit Merah,1.415815106722478,11.00087942551867,4
+scaler-standard_per_region_reselected-lr_s202,DKI Jakarta|Cabai Rawit Merah,1.4154931560324353,11.019211717321491,3
+nhits_local_cfg-local_s101,Banten|Cabai Rawit Merah,1.4143685764019673,12.279380724403255,2
+nhits_local_cfg-per_commodity_s303,Jawa Barat|Cabai Rawit Merah,1.4062329236738644,9.928870010589646,1
+scaler-standard_global_own-lr_s303,Jawa Timur|Cabai Rawit Merah,1.3941179972497588,12.120555838521584,2
+nhits_global_cfg-global_s101,DI Yogyakarta|Cabai Rawit Merah,1.3894035942376923,11.43598296341228,1
+nhits_per_region_cfg-per_commodity_s101,Jawa Barat|Cabai Rawit Merah,1.3713929208169386,9.909552319837065,1
+baseline_arima_refit,DI Yogyakarta|Cabai Rawit Merah,1.3709079674807152,11.88718911353656,6
+baseline_arima,DI Yogyakarta|Cabai Rawit Merah,1.366291343162493,11.828241068925893,6
+nhits_per_region_cfg-per_region_s42,Jawa Barat|Cabai Rawit Merah,1.365639881550044,9.758918154015648,1
+nhits_per_region_cfg-global_s101,DI Yogyakarta|Cabai Rawit Merah,1.3577285162404158,10.751333435280635,5
+nhits_global_cfg-shared_s404,Jawa Timur|Cabai Rawit Merah,1.3465158281760845,11.467112938236381,1
+scaler-standard_per_commodity_own-lr_s42,DI Yogyakarta|Cabai Rawit Merah,1.3429510701015424,10.936331984379231,4
+nhits_per_region_cfg-per_region_s202,Jawa Barat|Cabai Rawit Merah,1.3403708876694884,9.546992784108491,1
+scaler-standard_per_commodity_own-lr_s202,Jawa Barat|Cabai Merah Keriting,1.3311685543114877,9.636667978521535,2
+baseline_arima,Jawa Timur|Cabai Rawit Merah,1.3244125513156388,11.987907903199192,6
+baseline_arima_refit,Jawa Timur|Cabai Rawit Merah,1.3182581507096824,12.13095161601442,4
+nhits_per_region_cfg-global_s404,Jawa Barat|Cabai Rawit Merah,1.302423178903994,9.37740989755974,3
+nhits_per_region_cfg-global_s303,DI Yogyakarta|Cabai Rawit Merah,1.2961387492147904,10.942446910943818,1
+nhits_local_cfg-shared_s202,Banten|Cabai Rawit Merah,1.2254865984102088,10.608810269071629,6
+scaler-standard_per_commodity_own-lr_s101,Jawa Tengah|Cabai Merah Keriting,1.1397598161625284,10.168330156571416,2
+scaler-standard_per_commodity_own-lr_s202,Jawa Tengah|Cabai Merah Keriting,1.1050982495076997,9.940661450468776,2
+nhits_local_cfg-global_s404,Banten|Cabai Merah Keriting,1.0877005183780706,11.164945907563348,4

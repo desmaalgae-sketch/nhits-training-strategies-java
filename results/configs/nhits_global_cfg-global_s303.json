@@ -1,0 +1,17 @@
+{
+ "nama": "silang_global_cfg_global_s303",
+ "strategi": "global",
+ "seed": 303,
+ "scaler": "identity",
+ "val_size": 0,
+ "hp": {
+  "input_size": 30,
+  "learning_rate": 0.0053670157102147335,
+  "max_steps": 1000
+ },
+ "detik_latih": 143.09362363815308,
+ "detik_ramal": 0.5862448215484619,
+ "mase": 0.9296528975744898,
+ "selesai": "2026-12-22 00:26:02",
+ "konfigurasi": "cfg_global"
+}

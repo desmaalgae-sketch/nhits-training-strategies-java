@@ -1,0 +1,34 @@
+{
+ "nama": "ulang_per_wilayah_s404",
+ "strategi": "per_wilayah",
+ "seed": 404,
+ "scaler": "identity",
+ "val_size": 0,
+ "hp": {
+  "input_size": 120,
+  "learning_rate": 0.003888212492995625,
+  "max_steps": 1000,
+  "mlp_units": [
+   [
+    128,
+    128
+   ],
+   [
+    128,
+    128
+   ],
+   [
+    128,
+    128
+   ]
+  ],
+  "dropout_prob_theta": 0.24467585428035193,
+  "optimizer_kwargs": {
+   "weight_decay": 8.713693404792265e-06
+  }
+ },
+ "detik_latih": 288.6845180988312,
+ "detik_ramal": 2.036015748977661,
+ "mase": 0.8548711444560273,
+ "selesai": "2026-12-24 08:21:38"
+}

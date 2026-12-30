@@ -1,0 +1,17 @@
+{
+ "nama": "silang_lokal_cfg_per_wilayah_s404",
+ "strategi": "lokal",
+ "seed": 404,
+ "scaler": "identity",
+ "val_size": 0,
+ "hp": {
+  "input_size": 30,
+  "learning_rate": 0.0003330586354058584,
+  "max_steps": 1000
+ },
+ "detik_latih": 2856.5260224342346,
+ "detik_ramal": 8.775328159332275,
+ "mase": 1.0111265595255146,
+ "selesai": "2026-12-22 23:05:37",
+ "konfigurasi": "cfg_per_wilayah"
+}

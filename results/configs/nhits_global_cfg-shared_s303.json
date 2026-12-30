@@ -1,0 +1,17 @@
+{
+ "nama": "silang_global_bersama_s303",
+ "strategi": "global",
+ "seed": 303,
+ "scaler": "identity",
+ "val_size": 0,
+ "hp": {
+  "input_size": 120,
+  "learning_rate": 0.0004844219648695,
+  "max_steps": 1000
+ },
+ "detik_latih": 178.77360248565674,
+ "detik_ramal": 0.6253571510314941,
+ "mase": 1.0894593831965294,
+ "selesai": "2026-12-22 00:23:38",
+ "konfigurasi": "bersama"
+}

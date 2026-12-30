@@ -1,0 +1,17 @@
+{
+ "nama": "silang_per_wilayah_bersama_s404",
+ "strategi": "per_wilayah",
+ "seed": 404,
+ "scaler": "identity",
+ "val_size": 0,
+ "hp": {
+  "input_size": 120,
+  "learning_rate": 0.0004844219648695,
+  "max_steps": 1000
+ },
+ "detik_latih": 754.379800081253,
+ "detik_ramal": 2.0870015621185303,
+ "mase": 1.1046289917360286,
+ "selesai": "2026-12-22 04:28:55",
+ "konfigurasi": "bersama"
+}

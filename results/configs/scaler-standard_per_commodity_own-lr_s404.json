@@ -1,0 +1,17 @@
+{
+ "nama": "skala_standard_per_komoditas_sendiri_s404",
+ "strategi": "per_komoditas",
+ "seed": 404,
+ "scaler": "standard",
+ "val_size": 0,
+ "hp": {
+  "input_size": 30,
+  "learning_rate": 0.0008706201830701734,
+  "max_steps": 500
+ },
+ "detik_latih": 227.28895926475525,
+ "detik_ramal": 1.4959564208984375,
+ "mase": 1.1129011430790399,
+ "selesai": "2026-12-23 07:59:54",
+ "varian": "sendiri"
+}

@@ -1,0 +1,17 @@
+{
+ "nama": "skala_standard_per_wilayah_sendiri_s42",
+ "strategi": "per_wilayah",
+ "seed": 42,
+ "scaler": "standard",
+ "val_size": 0,
+ "hp": {
+  "input_size": 30,
+  "learning_rate": 0.0003330586354058584,
+  "max_steps": 1000
+ },
+ "detik_latih": 716.0780599117279,
+ "detik_ramal": 2.2610535621643066,
+ "mase": 1.1597568675622203,
+ "selesai": "2026-12-23 00:50:06",
+ "varian": "sendiri"
+}

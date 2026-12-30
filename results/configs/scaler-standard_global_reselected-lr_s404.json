@@ -1,0 +1,17 @@
+{
+ "nama": "skala_standard_global_lr_s404",
+ "strategi": "global",
+ "seed": 404,
+ "scaler": "standard",
+ "val_size": 0,
+ "hp": {
+  "input_size": 30,
+  "learning_rate": 0.0003,
+  "max_steps": 1000
+ },
+ "detik_latih": 124.14612007141113,
+ "detik_ramal": 0.5284123420715332,
+ "mase": 1.0361201773724635,
+ "selesai": "2026-12-23 07:56:05",
+ "varian": "lr"
+}

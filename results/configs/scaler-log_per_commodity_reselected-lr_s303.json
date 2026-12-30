@@ -1,0 +1,17 @@
+{
+ "nama": "skala_log_per_komoditas_lr_s303",
+ "strategi": "per_komoditas",
+ "seed": 303,
+ "scaler": "log",
+ "val_size": 0,
+ "hp": {
+  "input_size": 30,
+  "learning_rate": 0.001,
+  "max_steps": 500
+ },
+ "detik_latih": 223.19285202026367,
+ "detik_ramal": 1.4796650409698486,
+ "mase": 0.9127375999377197,
+ "selesai": "2026-12-23 07:29:17",
+ "varian": "lr"
+}

@@ -1,0 +1,17 @@
+{
+ "nama": "skala_log_per_komoditas_sendiri_s303",
+ "strategi": "per_komoditas",
+ "seed": 303,
+ "scaler": "log",
+ "val_size": 0,
+ "hp": {
+  "input_size": 30,
+  "learning_rate": 0.0008706201830701734,
+  "max_steps": 500
+ },
+ "detik_latih": 224.65841245651245,
+ "detik_ramal": 1.4725430011749268,
+ "mase": 0.9106412735073522,
+ "selesai": "2026-12-23 07:25:32",
+ "varian": "sendiri"
+}

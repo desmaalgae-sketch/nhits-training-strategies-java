@@ -1,0 +1,17 @@
+{
+ "nama": "silang_lokal_bersama_s202",
+ "strategi": "lokal",
+ "seed": 202,
+ "scaler": "identity",
+ "val_size": 0,
+ "hp": {
+  "input_size": 120,
+  "learning_rate": 0.0004844219648695,
+  "max_steps": 1000
+ },
+ "detik_latih": 2966.1947395801544,
+ "detik_ramal": 7.91288161277771,
+ "mase": 1.1688137768093565,
+ "selesai": "2026-12-21 07:17:13",
+ "konfigurasi": "bersama"
+}

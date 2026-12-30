@@ -1,0 +1,17 @@
+{
+ "nama": "skala_log_per_komoditas_sendiri_s42",
+ "strategi": "per_komoditas",
+ "seed": 42,
+ "scaler": "log",
+ "val_size": 0,
+ "hp": {
+  "input_size": 30,
+  "learning_rate": 0.0008706201830701734,
+  "max_steps": 500
+ },
+ "detik_latih": 223.74735713005066,
+ "detik_ramal": 1.5135648250579834,
+ "mase": 0.9196664489876847,
+ "selesai": "2026-12-23 02:29:02",
+ "varian": "sendiri"
+}

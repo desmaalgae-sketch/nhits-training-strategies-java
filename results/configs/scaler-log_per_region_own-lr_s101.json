@@ -1,0 +1,17 @@
+{
+ "nama": "skala_log_per_wilayah_sendiri_s101",
+ "strategi": "per_wilayah",
+ "seed": 101,
+ "scaler": "log",
+ "val_size": 0,
+ "hp": {
+  "input_size": 30,
+  "learning_rate": 0.0003330586354058584,
+  "max_steps": 1000
+ },
+ "detik_latih": 675.5922012329102,
+ "detik_ramal": 2.1473753452301025,
+ "mase": 1.0778276756460135,
+ "selesai": "2026-12-23 05:24:06",
+ "varian": "sendiri"
+}

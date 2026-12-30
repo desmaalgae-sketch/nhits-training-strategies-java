@@ -1,0 +1,17 @@
+{
+ "nama": "silang_global_cfg_global_s202",
+ "strategi": "global",
+ "seed": 202,
+ "scaler": "identity",
+ "val_size": 0,
+ "hp": {
+  "input_size": 30,
+  "learning_rate": 0.0053670157102147335,
+  "max_steps": 1000
+ },
+ "detik_latih": 120.18729329109192,
+ "detik_ramal": 0.5173296928405762,
+ "mase": 0.9029171344643999,
+ "selesai": "2026-12-21 05:51:27",
+ "konfigurasi": "cfg_global"
+}

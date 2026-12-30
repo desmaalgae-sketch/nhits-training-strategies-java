@@ -1,0 +1,17 @@
+{
+ "nama": "silang_per_wilayah_bersama_s101",
+ "strategi": "per_wilayah",
+ "seed": 101,
+ "scaler": "identity",
+ "val_size": 0,
+ "hp": {
+  "input_size": 120,
+  "learning_rate": 0.0004844219648695,
+  "max_steps": 1000
+ },
+ "detik_latih": 786.1983122825623,
+ "detik_ramal": 2.0910942554473877,
+ "mase": 1.0896521150968845,
+ "selesai": "2026-12-21 03:13:04",
+ "konfigurasi": "bersama"
+}

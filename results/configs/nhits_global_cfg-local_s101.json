@@ -1,0 +1,17 @@
+{
+ "nama": "silang_global_cfg_lokal_s101",
+ "strategi": "global",
+ "seed": 101,
+ "scaler": "identity",
+ "val_size": 0,
+ "hp": {
+  "input_size": 90,
+  "learning_rate": 0.007568292060167619,
+  "max_steps": 2000
+ },
+ "detik_latih": 287.687784910202,
+ "detik_ramal": 0.5364120006561279,
+ "mase": 1.0707598103429359,
+ "selesai": "2026-12-22 16:09:42",
+ "konfigurasi": "cfg_lokal"
+}

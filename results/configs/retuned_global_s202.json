@@ -1,0 +1,34 @@
+{
+ "nama": "ulang_global_s202",
+ "strategi": "global",
+ "seed": 202,
+ "scaler": "identity",
+ "val_size": 0,
+ "hp": {
+  "input_size": 10,
+  "learning_rate": 0.0008856452804286716,
+  "max_steps": 2000,
+  "mlp_units": [
+   [
+    128,
+    128
+   ],
+   [
+    128,
+    128
+   ],
+   [
+    128,
+    128
+   ]
+  ],
+  "dropout_prob_theta": 0.19229530561792563,
+  "optimizer_kwargs": {
+   "weight_decay": 0.0003835143108909261
+  }
+ },
+ "detik_latih": 94.15328788757324,
+ "detik_ramal": 0.4815821647644043,
+ "mase": 0.8786162062487196,
+ "selesai": "2026-12-24 05:25:43"
+}

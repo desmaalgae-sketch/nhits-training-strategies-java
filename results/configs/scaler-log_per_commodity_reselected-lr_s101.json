@@ -1,0 +1,17 @@
+{
+ "nama": "skala_log_per_komoditas_lr_s101",
+ "strategi": "per_komoditas",
+ "seed": 101,
+ "scaler": "log",
+ "val_size": 0,
+ "hp": {
+  "input_size": 30,
+  "learning_rate": 0.001,
+  "max_steps": 500
+ },
+ "detik_latih": 225.0198097229004,
+ "detik_ramal": 1.4978911876678467,
+ "mase": 0.9127640321301781,
+ "selesai": "2026-12-23 05:12:48",
+ "varian": "lr"
+}

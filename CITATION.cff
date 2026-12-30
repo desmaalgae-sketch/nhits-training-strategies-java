@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code or the saved results, please cite the article below."
+title: "Global, grouped, and local training strategies for N-HiTS in daily food price forecasting: reproducibility package"
+type: software
+authors:
+  - family-names: Fridasary
+    given-names: Algae Desma
+    affiliation: "Department of Mathematics, Universitas Negeri Semarang"
+  - family-names: Sanusi
+    given-names: Ratna Nur Mustika
+    affiliation: "Department of Mathematics, Universitas Negeri Semarang"
+repository-code: "https://github.com/desmaalgae-sketch/nhits-training-strategies-java"
+license: MIT
+keywords:
+  - N-HiTS
+  - global forecasting models
+  - food price forecasting
+  - designed experiment
+  - mixed model
+  - Indonesia
+preferred-citation:
+  type: article
+  title: "Global, grouped, and local training strategies for N-HiTS in daily food price forecasting: a designed experiment in Java, Indonesia"
+  authors:
+    - family-names: Fridasary
+      given-names: Algae Desma
+    - family-names: Sanusi
+      given-names: Ratna Nur Mustika
+  journal: "JUTI: Jurnal Ilmiah Teknologi Informasi"
+  status: submitted

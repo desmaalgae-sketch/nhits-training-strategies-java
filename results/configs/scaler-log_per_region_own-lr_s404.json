@@ -1,0 +1,17 @@
+{
+ "nama": "skala_log_per_wilayah_sendiri_s404",
+ "strategi": "per_wilayah",
+ "seed": 404,
+ "scaler": "log",
+ "val_size": 0,
+ "hp": {
+  "input_size": 30,
+  "learning_rate": 0.0003330586354058584,
+  "max_steps": 1000
+ },
+ "detik_latih": 685.0329828262329,
+ "detik_ramal": 2.1594951152801514,
+ "mase": 1.137290971096561,
+ "selesai": "2026-12-23 08:49:52",
+ "varian": "sendiri"
+}

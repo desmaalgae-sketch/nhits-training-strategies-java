@@ -1,0 +1,13 @@
+{
+ "params": {
+  "input_size": 10,
+  "learning_rate": 0.00012961604128591424,
+  "max_steps": 1000,
+  "unit": 512,
+  "henti_dini": false,
+  "dropout": 0.11028750078762085,
+  "weight_decay": 0.00021182065041491438
+ },
+ "nilai": 0.8479276934982529,
+ "n_trial": 30
+}

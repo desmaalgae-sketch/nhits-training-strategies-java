@@ -1,0 +1,17 @@
+{
+ "nama": "skala_log_per_komoditas_lr_s404",
+ "strategi": "per_komoditas",
+ "seed": 404,
+ "scaler": "log",
+ "val_size": 0,
+ "hp": {
+  "input_size": 30,
+  "learning_rate": 0.001,
+  "max_steps": 500
+ },
+ "detik_latih": 226.12558794021606,
+ "detik_ramal": 1.4891431331634521,
+ "mase": 0.9079995167892231,
+ "selesai": "2026-12-23 08:38:24",
+ "varian": "lr"
+}

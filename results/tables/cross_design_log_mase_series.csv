@@ -1,0 +1,481 @@
+series,commodity,strategy,config,y
+Banten|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,global,shared,0.21570126043291182
+Banten|Beras Kualitas Medium I,Beras Kualitas Medium I,global,shared,0.03545491249504404
+Banten|Cabai Merah Keriting,Cabai Merah Keriting,global,shared,-0.05232429745776253
+Banten|Cabai Rawit Merah,Cabai Rawit Merah,global,shared,-0.014164971394091902
+DI Yogyakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,global,shared,-0.5523289910118068
+DI Yogyakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,global,shared,0.18713599560638788
+DI Yogyakarta|Cabai Merah Keriting,Cabai Merah Keriting,global,shared,-0.07926022257898288
+DI Yogyakarta|Cabai Rawit Merah,Cabai Rawit Merah,global,shared,0.12242865486758658
+DKI Jakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,global,shared,0.1914016465934056
+DKI Jakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,global,shared,-0.2085617874773126
+DKI Jakarta|Cabai Merah Keriting,Cabai Merah Keriting,global,shared,-0.016778452786736748
+DKI Jakarta|Cabai Rawit Merah,Cabai Rawit Merah,global,shared,-0.0683674633278599
+Jawa Barat|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,global,shared,0.22567440959860088
+Jawa Barat|Beras Kualitas Medium I,Beras Kualitas Medium I,global,shared,0.19411847069085952
+Jawa Barat|Cabai Merah Keriting,Cabai Merah Keriting,global,shared,0.19968106089686313
+Jawa Barat|Cabai Rawit Merah,Cabai Rawit Merah,global,shared,0.1466617098239822
+Jawa Tengah|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,global,shared,0.24739900147853783
+Jawa Tengah|Beras Kualitas Medium I,Beras Kualitas Medium I,global,shared,-0.22418741549159474
+Jawa Tengah|Cabai Merah Keriting,Cabai Merah Keriting,global,shared,0.05914047321085656
+Jawa Tengah|Cabai Rawit Merah,Cabai Rawit Merah,global,shared,0.14352823192821917
+Jawa Timur|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,global,shared,0.1930222593891494
+Jawa Timur|Beras Kualitas Medium I,Beras Kualitas Medium I,global,shared,-0.1528250193677438
+Jawa Timur|Cabai Merah Keriting,Cabai Merah Keriting,global,shared,0.1563997896737738
+Jawa Timur|Cabai Rawit Merah,Cabai Rawit Merah,global,shared,0.16442223866570171
+Banten|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,global,global,-0.13978623981250987
+Banten|Beras Kualitas Medium I,Beras Kualitas Medium I,global,global,-0.07962224610491289
+Banten|Cabai Merah Keriting,Cabai Merah Keriting,global,global,-0.2757573580731921
+Banten|Cabai Rawit Merah,Cabai Rawit Merah,global,global,0.08806381594348434
+DI Yogyakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,global,global,-0.6301719915445639
+DI Yogyakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,global,global,0.1849750876105357
+DI Yogyakarta|Cabai Merah Keriting,Cabai Merah Keriting,global,global,-0.17293174782831594
+DI Yogyakarta|Cabai Rawit Merah,Cabai Rawit Merah,global,global,0.2914878626857611
+DKI Jakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,global,global,0.14885880383716127
+DKI Jakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,global,global,-0.24488916797161792
+DKI Jakarta|Cabai Merah Keriting,Cabai Merah Keriting,global,global,-0.13421732654164067
+DKI Jakarta|Cabai Rawit Merah,Cabai Rawit Merah,global,global,0.18826395809787852
+Jawa Barat|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,global,global,-0.1858368352051399
+Jawa Barat|Beras Kualitas Medium I,Beras Kualitas Medium I,global,global,0.3106339397397989
+Jawa Barat|Cabai Merah Keriting,Cabai Merah Keriting,global,global,-0.044193902959799296
+Jawa Barat|Cabai Rawit Merah,Cabai Rawit Merah,global,global,0.21398149665106572
+Jawa Tengah|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,global,global,-0.45534205866961985
+Jawa Tengah|Beras Kualitas Medium I,Beras Kualitas Medium I,global,global,-0.13121046751492155
+Jawa Tengah|Cabai Merah Keriting,Cabai Merah Keriting,global,global,-0.2473013466238895
+Jawa Tengah|Cabai Rawit Merah,Cabai Rawit Merah,global,global,0.29622950716119856
+Jawa Timur|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,global,global,-0.22175689719363256
+Jawa Timur|Beras Kualitas Medium I,Beras Kualitas Medium I,global,global,-0.12172367989854474
+Jawa Timur|Cabai Merah Keriting,Cabai Merah Keriting,global,global,-0.14976201082829008
+Jawa Timur|Cabai Rawit Merah,Cabai Rawit Merah,global,global,0.3374413287799491
+Banten|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,global,per_commodity,-0.18832475320604344
+Banten|Beras Kualitas Medium I,Beras Kualitas Medium I,global,per_commodity,0.31429608195574454
+Banten|Cabai Merah Keriting,Cabai Merah Keriting,global,per_commodity,-0.31207468271169725
+Banten|Cabai Rawit Merah,Cabai Rawit Merah,global,per_commodity,0.07160274087491707
+DI Yogyakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,global,per_commodity,-0.6859478651149736
+DI Yogyakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,global,per_commodity,0.467910110262872
+DI Yogyakarta|Cabai Merah Keriting,Cabai Merah Keriting,global,per_commodity,-0.17035934685515575
+DI Yogyakarta|Cabai Rawit Merah,Cabai Rawit Merah,global,per_commodity,0.2865604236122539
+DKI Jakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,global,per_commodity,0.12622090289951596
+DKI Jakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,global,per_commodity,0.07524319964677709
+DKI Jakarta|Cabai Merah Keriting,Cabai Merah Keriting,global,per_commodity,-0.14452997065575388
+DKI Jakarta|Cabai Rawit Merah,Cabai Rawit Merah,global,per_commodity,0.17543417832931751
+Jawa Barat|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,global,per_commodity,-0.1702885278068973
+Jawa Barat|Beras Kualitas Medium I,Beras Kualitas Medium I,global,per_commodity,0.40016351230168096
+Jawa Barat|Cabai Merah Keriting,Cabai Merah Keriting,global,per_commodity,-0.1027345018354248
+Jawa Barat|Cabai Rawit Merah,Cabai Rawit Merah,global,per_commodity,0.2024506176609555
+Jawa Tengah|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,global,per_commodity,-0.39611318584432575
+Jawa Tengah|Beras Kualitas Medium I,Beras Kualitas Medium I,global,per_commodity,-0.045618314425123964
+Jawa Tengah|Cabai Merah Keriting,Cabai Merah Keriting,global,per_commodity,-0.30539512926594564
+Jawa Tengah|Cabai Rawit Merah,Cabai Rawit Merah,global,per_commodity,0.28008390637796554
+Jawa Timur|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,global,per_commodity,-0.2185349347642893
+Jawa Timur|Beras Kualitas Medium I,Beras Kualitas Medium I,global,per_commodity,-0.03942787515277774
+Jawa Timur|Cabai Merah Keriting,Cabai Merah Keriting,global,per_commodity,-0.2068530008098312
+Jawa Timur|Cabai Rawit Merah,Cabai Rawit Merah,global,per_commodity,0.2770725485193229
+Banten|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,global,per_region,-0.1687618752587577
+Banten|Beras Kualitas Medium I,Beras Kualitas Medium I,global,per_region,0.27565374121350655
+Banten|Cabai Merah Keriting,Cabai Merah Keriting,global,per_region,-0.3034810647699997
+Banten|Cabai Rawit Merah,Cabai Rawit Merah,global,per_region,0.11823544658036123
+DI Yogyakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,global,per_region,-0.6646253739140932
+DI Yogyakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,global,per_region,0.4568375956710769
+DI Yogyakarta|Cabai Merah Keriting,Cabai Merah Keriting,global,per_region,-0.19967843391303416
+DI Yogyakarta|Cabai Rawit Merah,Cabai Rawit Merah,global,per_region,0.30359308695299675
+DKI Jakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,global,per_region,0.14725262445185175
+DKI Jakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,global,per_region,0.062053303266007484
+DKI Jakarta|Cabai Merah Keriting,Cabai Merah Keriting,global,per_region,-0.1810762384739123
+DKI Jakarta|Cabai Rawit Merah,Cabai Rawit Merah,global,per_region,0.21898185943238593
+Jawa Barat|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,global,per_region,-0.1933956534259385
+Jawa Barat|Beras Kualitas Medium I,Beras Kualitas Medium I,global,per_region,0.3717186164559688
+Jawa Barat|Cabai Merah Keriting,Cabai Merah Keriting,global,per_region,-0.10133259283914846
+Jawa Barat|Cabai Rawit Merah,Cabai Rawit Merah,global,per_region,0.22537377385836804
+Jawa Tengah|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,global,per_region,-0.45985867601873276
+Jawa Tengah|Beras Kualitas Medium I,Beras Kualitas Medium I,global,per_region,-0.10110794974493834
+Jawa Tengah|Cabai Merah Keriting,Cabai Merah Keriting,global,per_region,-0.27801203397308133
+Jawa Tengah|Cabai Rawit Merah,Cabai Rawit Merah,global,per_region,0.3227812290435451
+Jawa Timur|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,global,per_region,-0.21451591469549655
+Jawa Timur|Beras Kualitas Medium I,Beras Kualitas Medium I,global,per_region,-0.02975507692840349
+Jawa Timur|Cabai Merah Keriting,Cabai Merah Keriting,global,per_region,-0.20564303628053401
+Jawa Timur|Cabai Rawit Merah,Cabai Rawit Merah,global,per_region,0.3706345488103703
+Banten|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,global,local,-0.021164642514989656
+Banten|Beras Kualitas Medium I,Beras Kualitas Medium I,global,local,0.2955338574147229
+Banten|Cabai Merah Keriting,Cabai Merah Keriting,global,local,-0.08345915833508462
+Banten|Cabai Rawit Merah,Cabai Rawit Merah,global,local,0.12198342116380971
+DI Yogyakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,global,local,-0.6804255336724804
+DI Yogyakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,global,local,0.5809367267797743
+DI Yogyakarta|Cabai Merah Keriting,Cabai Merah Keriting,global,local,-0.03041408712892112
+DI Yogyakarta|Cabai Rawit Merah,Cabai Rawit Merah,global,local,0.25516771938665095
+DKI Jakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,global,local,0.056365852681113715
+DKI Jakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,global,local,0.20224904403325109
+DKI Jakarta|Cabai Merah Keriting,Cabai Merah Keriting,global,local,-0.06954757418345714
+DKI Jakarta|Cabai Rawit Merah,Cabai Rawit Merah,global,local,0.0933157648100987
+Jawa Barat|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,global,local,-0.007868868365846321
+Jawa Barat|Beras Kualitas Medium I,Beras Kualitas Medium I,global,local,0.4340324325162241
+Jawa Barat|Cabai Merah Keriting,Cabai Merah Keriting,global,local,0.11044711790192915
+Jawa Barat|Cabai Rawit Merah,Cabai Rawit Merah,global,local,0.2296799634218865
+Jawa Tengah|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,global,local,-0.17754038809903672
+Jawa Tengah|Beras Kualitas Medium I,Beras Kualitas Medium I,global,local,-0.019571786090891642
+Jawa Tengah|Cabai Merah Keriting,Cabai Merah Keriting,global,local,-0.18796682826789823
+Jawa Tengah|Cabai Rawit Merah,Cabai Rawit Merah,global,local,0.28158655804596217
+Jawa Timur|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,global,local,-0.15496883704249523
+Jawa Timur|Beras Kualitas Medium I,Beras Kualitas Medium I,global,local,-0.0429341192634808
+Jawa Timur|Cabai Merah Keriting,Cabai Merah Keriting,global,local,0.022295346048060865
+Jawa Timur|Cabai Rawit Merah,Cabai Rawit Merah,global,local,0.20167293886557164
+Banten|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_commodity,shared,0.2725799661730381
+Banten|Beras Kualitas Medium I,Beras Kualitas Medium I,per_commodity,shared,-0.6017633832530865
+Banten|Cabai Merah Keriting,Cabai Merah Keriting,per_commodity,shared,0.07029845999526481
+Banten|Cabai Rawit Merah,Cabai Rawit Merah,per_commodity,shared,-0.044659286654760696
+DI Yogyakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_commodity,shared,-0.049757470280375964
+DI Yogyakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,per_commodity,shared,-0.4061303626045857
+DI Yogyakarta|Cabai Merah Keriting,Cabai Merah Keriting,per_commodity,shared,0.1799607827803464
+DI Yogyakarta|Cabai Rawit Merah,Cabai Rawit Merah,per_commodity,shared,0.2629513594814452
+DKI Jakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_commodity,shared,0.497777130163713
+DKI Jakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,per_commodity,shared,-1.007479916683123
+DKI Jakarta|Cabai Merah Keriting,Cabai Merah Keriting,per_commodity,shared,0.16082411151679604
+DKI Jakarta|Cabai Rawit Merah,Cabai Rawit Merah,per_commodity,shared,-0.07568030567857512
+Jawa Barat|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_commodity,shared,0.345901312930775
+Jawa Barat|Beras Kualitas Medium I,Beras Kualitas Medium I,per_commodity,shared,-0.06671535965080248
+Jawa Barat|Cabai Merah Keriting,Cabai Merah Keriting,per_commodity,shared,0.42971067660241885
+Jawa Barat|Cabai Rawit Merah,Cabai Rawit Merah,per_commodity,shared,0.09125146312356833
+Jawa Tengah|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_commodity,shared,0.022289761150394362
+Jawa Tengah|Beras Kualitas Medium I,Beras Kualitas Medium I,per_commodity,shared,-0.47597833268972245
+Jawa Tengah|Cabai Merah Keriting,Cabai Merah Keriting,per_commodity,shared,0.255356621114471
+Jawa Tengah|Cabai Rawit Merah,Cabai Rawit Merah,per_commodity,shared,0.1449382640295759
+Jawa Timur|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_commodity,shared,0.1297770373186084
+Jawa Timur|Beras Kualitas Medium I,Beras Kualitas Medium I,per_commodity,shared,-0.4488157384717758
+Jawa Timur|Cabai Merah Keriting,Cabai Merah Keriting,per_commodity,shared,0.24178189614817866
+Jawa Timur|Cabai Rawit Merah,Cabai Rawit Merah,per_commodity,shared,0.17082972259604876
+Banten|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_commodity,global,-0.23189007706049783
+Banten|Beras Kualitas Medium I,Beras Kualitas Medium I,per_commodity,global,-0.571429906359564
+Banten|Cabai Merah Keriting,Cabai Merah Keriting,per_commodity,global,-0.20581099941481762
+Banten|Cabai Rawit Merah,Cabai Rawit Merah,per_commodity,global,0.4061443382421467
+DI Yogyakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_commodity,global,-0.5832334873030861
+DI Yogyakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,per_commodity,global,-0.3620179794198868
+DI Yogyakarta|Cabai Merah Keriting,Cabai Merah Keriting,per_commodity,global,-0.06882884090268213
+DI Yogyakarta|Cabai Rawit Merah,Cabai Rawit Merah,per_commodity,global,0.390360347709248
+DKI Jakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_commodity,global,0.17136886709271654
+DKI Jakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,per_commodity,global,-0.950153851815816
+DKI Jakarta|Cabai Merah Keriting,Cabai Merah Keriting,per_commodity,global,0.025247542936618628
+DKI Jakarta|Cabai Rawit Merah,Cabai Rawit Merah,per_commodity,global,0.3657585059549454
+Jawa Barat|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_commodity,global,-0.16012380703839219
+Jawa Barat|Beras Kualitas Medium I,Beras Kualitas Medium I,per_commodity,global,-0.056596136227529806
+Jawa Barat|Cabai Merah Keriting,Cabai Merah Keriting,per_commodity,global,0.11533596901928715
+Jawa Barat|Cabai Rawit Merah,Cabai Rawit Merah,per_commodity,global,0.34963391521042697
+Jawa Tengah|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_commodity,global,-0.4387691528540465
+Jawa Tengah|Beras Kualitas Medium I,Beras Kualitas Medium I,per_commodity,global,-0.467091520636907
+Jawa Tengah|Cabai Merah Keriting,Cabai Merah Keriting,per_commodity,global,-0.04664229280653429
+Jawa Tengah|Cabai Rawit Merah,Cabai Rawit Merah,per_commodity,global,0.5406761617733622
+Jawa Timur|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_commodity,global,-0.20920268306383308
+Jawa Timur|Beras Kualitas Medium I,Beras Kualitas Medium I,per_commodity,global,-0.4397936903522234
+Jawa Timur|Cabai Merah Keriting,Cabai Merah Keriting,per_commodity,global,0.06906493596816131
+Jawa Timur|Cabai Rawit Merah,Cabai Rawit Merah,per_commodity,global,0.47923030048293
+Banten|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_commodity,per_commodity,-0.2373931837261511
+Banten|Beras Kualitas Medium I,Beras Kualitas Medium I,per_commodity,per_commodity,-0.5944713618963557
+Banten|Cabai Merah Keriting,Cabai Merah Keriting,per_commodity,per_commodity,-0.24668939114594468
+Banten|Cabai Rawit Merah,Cabai Rawit Merah,per_commodity,per_commodity,0.2062986622264431
+DI Yogyakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_commodity,per_commodity,-0.6292895909732757
+DI Yogyakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,per_commodity,per_commodity,-0.39656184546714635
+DI Yogyakarta|Cabai Merah Keriting,Cabai Merah Keriting,per_commodity,per_commodity,-0.11392064477631611
+DI Yogyakarta|Cabai Rawit Merah,Cabai Rawit Merah,per_commodity,per_commodity,0.3153691763692936
+DKI Jakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_commodity,per_commodity,0.18777417311326958
+DKI Jakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,per_commodity,per_commodity,-0.9936538930397296
+DKI Jakarta|Cabai Merah Keriting,Cabai Merah Keriting,per_commodity,per_commodity,-0.05415666017643317
+DKI Jakarta|Cabai Rawit Merah,Cabai Rawit Merah,per_commodity,per_commodity,0.20652089554173103
+Jawa Barat|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_commodity,per_commodity,-0.14028470018299982
+Jawa Barat|Beras Kualitas Medium I,Beras Kualitas Medium I,per_commodity,per_commodity,-0.06433132279783679
+Jawa Barat|Cabai Merah Keriting,Cabai Merah Keriting,per_commodity,per_commodity,-0.06798712973861308
+Jawa Barat|Cabai Rawit Merah,Cabai Rawit Merah,per_commodity,per_commodity,0.24727958571766248
+Jawa Tengah|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_commodity,per_commodity,-0.37789168324876093
+Jawa Tengah|Beras Kualitas Medium I,Beras Kualitas Medium I,per_commodity,per_commodity,-0.4737728733727179
+Jawa Tengah|Cabai Merah Keriting,Cabai Merah Keriting,per_commodity,per_commodity,-0.17868597168075387
+Jawa Tengah|Cabai Rawit Merah,Cabai Rawit Merah,per_commodity,per_commodity,0.36135182796921916
+Jawa Timur|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_commodity,per_commodity,-0.2101209280229131
+Jawa Timur|Beras Kualitas Medium I,Beras Kualitas Medium I,per_commodity,per_commodity,-0.446472288991126
+Jawa Timur|Cabai Merah Keriting,Cabai Merah Keriting,per_commodity,per_commodity,-0.03858346443042394
+Jawa Timur|Cabai Rawit Merah,Cabai Rawit Merah,per_commodity,per_commodity,0.3218312031653112
+Banten|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_commodity,per_region,-0.22967362164796148
+Banten|Beras Kualitas Medium I,Beras Kualitas Medium I,per_commodity,per_region,-0.576182878824052
+Banten|Cabai Merah Keriting,Cabai Merah Keriting,per_commodity,per_region,-0.2499143864165029
+Banten|Cabai Rawit Merah,Cabai Rawit Merah,per_commodity,per_region,0.2504498106017241
+DI Yogyakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_commodity,per_region,-0.5710241954014859
+DI Yogyakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,per_commodity,per_region,-0.3777572784541599
+DI Yogyakarta|Cabai Merah Keriting,Cabai Merah Keriting,per_commodity,per_region,-0.07988855425477515
+DI Yogyakarta|Cabai Rawit Merah,Cabai Rawit Merah,per_commodity,per_region,0.3242384925427687
+DKI Jakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_commodity,per_region,0.19766199209064075
+DKI Jakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,per_commodity,per_region,-0.9676711521334473
+DKI Jakarta|Cabai Merah Keriting,Cabai Merah Keriting,per_commodity,per_region,0.007638913461672316
+DKI Jakarta|Cabai Rawit Merah,Cabai Rawit Merah,per_commodity,per_region,0.2665116961970012
+Jawa Barat|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_commodity,per_region,-0.1489801944093932
+Jawa Barat|Beras Kualitas Medium I,Beras Kualitas Medium I,per_commodity,per_region,-0.061428466933941675
+Jawa Barat|Cabai Merah Keriting,Cabai Merah Keriting,per_commodity,per_region,0.04281074800442205
+Jawa Barat|Cabai Rawit Merah,Cabai Rawit Merah,per_commodity,per_region,0.2858367845823607
+Jawa Tengah|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_commodity,per_region,-0.4103311546513987
+Jawa Tengah|Beras Kualitas Medium I,Beras Kualitas Medium I,per_commodity,per_region,-0.46939234216834835
+Jawa Tengah|Cabai Merah Keriting,Cabai Merah Keriting,per_commodity,per_region,-0.051638321801432394
+Jawa Tengah|Cabai Rawit Merah,Cabai Rawit Merah,per_commodity,per_region,0.4001741584450296
+Jawa Timur|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_commodity,per_region,-0.22773539514517446
+Jawa Timur|Beras Kualitas Medium I,Beras Kualitas Medium I,per_commodity,per_region,-0.4423508421515117
+Jawa Timur|Cabai Merah Keriting,Cabai Merah Keriting,per_commodity,per_region,0.02394356586310651
+Jawa Timur|Cabai Rawit Merah,Cabai Rawit Merah,per_commodity,per_region,0.3469769780767545
+Banten|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_commodity,local,-0.05163132052252077
+Banten|Beras Kualitas Medium I,Beras Kualitas Medium I,per_commodity,local,0.4352199822841548
+Banten|Cabai Merah Keriting,Cabai Merah Keriting,per_commodity,local,-0.12636773018777686
+Banten|Cabai Rawit Merah,Cabai Rawit Merah,per_commodity,local,0.19381139756874838
+DI Yogyakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_commodity,local,-0.530677139806306
+DI Yogyakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,per_commodity,local,0.7143576045264717
+DI Yogyakarta|Cabai Merah Keriting,Cabai Merah Keriting,per_commodity,local,0.051375440201455645
+DI Yogyakarta|Cabai Rawit Merah,Cabai Rawit Merah,per_commodity,local,0.23812494507276732
+DKI Jakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_commodity,local,0.17131704895549868
+DKI Jakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,per_commodity,local,0.2763734044386891
+DKI Jakarta|Cabai Merah Keriting,Cabai Merah Keriting,per_commodity,local,-0.14660932825489778
+DKI Jakarta|Cabai Rawit Merah,Cabai Rawit Merah,per_commodity,local,0.21002153796812126
+Jawa Barat|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_commodity,local,0.019969742136022067
+Jawa Barat|Beras Kualitas Medium I,Beras Kualitas Medium I,per_commodity,local,0.858668190129643
+Jawa Barat|Cabai Merah Keriting,Cabai Merah Keriting,per_commodity,local,0.08328034666446632
+Jawa Barat|Cabai Rawit Merah,Cabai Rawit Merah,per_commodity,local,0.3111700982771929
+Jawa Tengah|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_commodity,local,-0.16946232292581462
+Jawa Tengah|Beras Kualitas Medium I,Beras Kualitas Medium I,per_commodity,local,0.42403382416349544
+Jawa Tengah|Cabai Merah Keriting,Cabai Merah Keriting,per_commodity,local,-0.12078091750224243
+Jawa Tengah|Cabai Rawit Merah,Cabai Rawit Merah,per_commodity,local,0.31898777982075976
+Jawa Timur|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_commodity,local,-0.11284542287163493
+Jawa Timur|Beras Kualitas Medium I,Beras Kualitas Medium I,per_commodity,local,0.4149439133508424
+Jawa Timur|Cabai Merah Keriting,Cabai Merah Keriting,per_commodity,local,-0.023586243646314307
+Jawa Timur|Cabai Rawit Merah,Cabai Rawit Merah,per_commodity,local,0.2439764748282663
+Banten|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_region,shared,0.2944484170362102
+Banten|Beras Kualitas Medium I,Beras Kualitas Medium I,per_region,shared,0.06832880390945409
+Banten|Cabai Merah Keriting,Cabai Merah Keriting,per_region,shared,0.11595149677144204
+Banten|Cabai Rawit Merah,Cabai Rawit Merah,per_region,shared,0.1054331885356959
+DI Yogyakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_region,shared,-0.5489283818198947
+DI Yogyakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,per_region,shared,-0.020417079589169284
+DI Yogyakarta|Cabai Merah Keriting,Cabai Merah Keriting,per_region,shared,0.153780753018451
+DI Yogyakarta|Cabai Rawit Merah,Cabai Rawit Merah,per_region,shared,0.20873576432972135
+DKI Jakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_region,shared,0.31329434512928506
+DKI Jakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,per_region,shared,-0.3352789593490975
+DKI Jakarta|Cabai Merah Keriting,Cabai Merah Keriting,per_region,shared,0.05568781516657932
+DKI Jakarta|Cabai Rawit Merah,Cabai Rawit Merah,per_region,shared,-0.03275867105466519
+Jawa Barat|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_region,shared,0.26233279389650865
+Jawa Barat|Beras Kualitas Medium I,Beras Kualitas Medium I,per_region,shared,0.14513450531106042
+Jawa Barat|Cabai Merah Keriting,Cabai Merah Keriting,per_region,shared,0.045038003249873566
+Jawa Barat|Cabai Rawit Merah,Cabai Rawit Merah,per_region,shared,0.08807958826205725
+Jawa Tengah|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_region,shared,0.17030072848074454
+Jawa Tengah|Beras Kualitas Medium I,Beras Kualitas Medium I,per_region,shared,-0.34207378690432194
+Jawa Tengah|Cabai Merah Keriting,Cabai Merah Keriting,per_region,shared,0.20627606295937467
+Jawa Tengah|Cabai Rawit Merah,Cabai Rawit Merah,per_region,shared,0.27615066247733705
+Jawa Timur|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_region,shared,0.25896619355958955
+Jawa Timur|Beras Kualitas Medium I,Beras Kualitas Medium I,per_region,shared,-0.16036051253246628
+Jawa Timur|Cabai Merah Keriting,Cabai Merah Keriting,per_region,shared,0.08152904245368907
+Jawa Timur|Cabai Rawit Merah,Cabai Rawit Merah,per_region,shared,0.2021259697009607
+Banten|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_region,global,-0.1826094254881182
+Banten|Beras Kualitas Medium I,Beras Kualitas Medium I,per_region,global,0.16593845510391364
+Banten|Cabai Merah Keriting,Cabai Merah Keriting,per_region,global,-0.12972487350893083
+Banten|Cabai Rawit Merah,Cabai Rawit Merah,per_region,global,0.17615167033098564
+DI Yogyakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_region,global,-0.7250460523978728
+DI Yogyakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,per_region,global,0.00023757935409655096
+DI Yogyakarta|Cabai Merah Keriting,Cabai Merah Keriting,per_region,global,-0.10043264681861155
+DI Yogyakarta|Cabai Rawit Merah,Cabai Rawit Merah,per_region,global,0.34281464049693544
+DKI Jakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_region,global,0.07916991458834997
+DKI Jakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,per_region,global,-0.34894865485819243
+DKI Jakarta|Cabai Merah Keriting,Cabai Merah Keriting,per_region,global,-0.10254225082393928
+DKI Jakarta|Cabai Rawit Merah,Cabai Rawit Merah,per_region,global,0.20472105187753878
+Jawa Barat|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_region,global,-0.18540900305483637
+Jawa Barat|Beras Kualitas Medium I,Beras Kualitas Medium I,per_region,global,0.18293160812007442
+Jawa Barat|Cabai Merah Keriting,Cabai Merah Keriting,per_region,global,-0.019767357681056974
+Jawa Barat|Cabai Rawit Merah,Cabai Rawit Merah,per_region,global,0.2653309442415359
+Jawa Tengah|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_region,global,-0.5150368471490645
+Jawa Tengah|Beras Kualitas Medium I,Beras Kualitas Medium I,per_region,global,-0.05912693130984631
+Jawa Tengah|Cabai Merah Keriting,Cabai Merah Keriting,per_region,global,-0.022561665052512992
+Jawa Tengah|Cabai Rawit Merah,Cabai Rawit Merah,per_region,global,0.5067880870493943
+Jawa Timur|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_region,global,-0.16240660984741617
+Jawa Timur|Beras Kualitas Medium I,Beras Kualitas Medium I,per_region,global,-0.001795808893903178
+Jawa Timur|Cabai Merah Keriting,Cabai Merah Keriting,per_region,global,-0.08295234729074603
+Jawa Timur|Cabai Rawit Merah,Cabai Rawit Merah,per_region,global,0.3577223642499774
+Banten|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_region,per_commodity,-0.17739576552662079
+Banten|Beras Kualitas Medium I,Beras Kualitas Medium I,per_region,per_commodity,0.2325016519881517
+Banten|Cabai Merah Keriting,Cabai Merah Keriting,per_region,per_commodity,-0.2649855773761286
+Banten|Cabai Rawit Merah,Cabai Rawit Merah,per_region,per_commodity,0.0797457346048567
+DI Yogyakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_region,per_commodity,-0.7624637050650036
+DI Yogyakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,per_region,per_commodity,0.282555734647055
+DI Yogyakarta|Cabai Merah Keriting,Cabai Merah Keriting,per_region,per_commodity,-0.19578205927213865
+DI Yogyakarta|Cabai Rawit Merah,Cabai Rawit Merah,per_region,per_commodity,0.22234413675760406
+DKI Jakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_region,per_commodity,0.051610003747809864
+DKI Jakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,per_region,per_commodity,-0.006080532650376213
+DKI Jakarta|Cabai Merah Keriting,Cabai Merah Keriting,per_region,per_commodity,-0.08198377233715909
+DKI Jakarta|Cabai Rawit Merah,Cabai Rawit Merah,per_region,per_commodity,0.07384847630852934
+Jawa Barat|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_region,per_commodity,-0.23678988059364622
+Jawa Barat|Beras Kualitas Medium I,Beras Kualitas Medium I,per_region,per_commodity,0.6430541352635524
+Jawa Barat|Cabai Merah Keriting,Cabai Merah Keriting,per_region,per_commodity,-0.16505548206004042
+Jawa Barat|Cabai Rawit Merah,Cabai Rawit Merah,per_region,per_commodity,0.2878421970445122
+Jawa Tengah|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_region,per_commodity,-0.383991235107367
+Jawa Tengah|Beras Kualitas Medium I,Beras Kualitas Medium I,per_region,per_commodity,-0.1387894961652669
+Jawa Tengah|Cabai Merah Keriting,Cabai Merah Keriting,per_region,per_commodity,-0.26003275039986035
+Jawa Tengah|Cabai Rawit Merah,Cabai Rawit Merah,per_region,per_commodity,0.39501861946173483
+Jawa Timur|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_region,per_commodity,-0.22648687733084957
+Jawa Timur|Beras Kualitas Medium I,Beras Kualitas Medium I,per_region,per_commodity,-0.05563991556356514
+Jawa Timur|Cabai Merah Keriting,Cabai Merah Keriting,per_region,per_commodity,-0.2140982008280865
+Jawa Timur|Cabai Rawit Merah,Cabai Rawit Merah,per_region,per_commodity,0.2901723869097927
+Banten|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_region,per_region,-0.20126086361156187
+Banten|Beras Kualitas Medium I,Beras Kualitas Medium I,per_region,per_region,0.2603785506939206
+Banten|Cabai Merah Keriting,Cabai Merah Keriting,per_region,per_region,-0.20428323083388897
+Banten|Cabai Rawit Merah,Cabai Rawit Merah,per_region,per_region,0.2230912593869392
+DI Yogyakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_region,per_region,-0.760943895608428
+DI Yogyakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,per_region,per_region,0.23765768355558364
+DI Yogyakarta|Cabai Merah Keriting,Cabai Merah Keriting,per_region,per_region,-0.1444132609523991
+DI Yogyakarta|Cabai Rawit Merah,Cabai Rawit Merah,per_region,per_region,0.2947979571805739
+DKI Jakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_region,per_region,0.06405242490752852
+DKI Jakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,per_region,per_region,-0.1929881248817972
+DKI Jakarta|Cabai Merah Keriting,Cabai Merah Keriting,per_region,per_region,-0.13646874063133244
+DKI Jakarta|Cabai Rawit Merah,Cabai Rawit Merah,per_region,per_region,0.1956483581384586
+Jawa Barat|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_region,per_region,-0.21434690246951357
+Jawa Barat|Beras Kualitas Medium I,Beras Kualitas Medium I,per_region,per_region,0.6369340975627293
+Jawa Barat|Cabai Merah Keriting,Cabai Merah Keriting,per_region,per_region,-0.1240840565069552
+Jawa Barat|Cabai Rawit Merah,Cabai Rawit Merah,per_region,per_region,0.3177791330403469
+Jawa Tengah|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_region,per_region,-0.455571661356532
+Jawa Tengah|Beras Kualitas Medium I,Beras Kualitas Medium I,per_region,per_region,-0.257521686712472
+Jawa Tengah|Cabai Merah Keriting,Cabai Merah Keriting,per_region,per_region,-0.22792290389552844
+Jawa Tengah|Cabai Rawit Merah,Cabai Rawit Merah,per_region,per_region,0.4003801491508897
+Jawa Timur|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_region,per_region,-0.16143013381287014
+Jawa Timur|Beras Kualitas Medium I,Beras Kualitas Medium I,per_region,per_region,0.09372086992943272
+Jawa Timur|Cabai Merah Keriting,Cabai Merah Keriting,per_region,per_region,-0.12431226892229144
+Jawa Timur|Cabai Rawit Merah,Cabai Rawit Merah,per_region,per_region,0.3324380776952888
+Banten|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_region,local,0.021868592736340918
+Banten|Beras Kualitas Medium I,Beras Kualitas Medium I,per_region,local,0.5001866985646786
+Banten|Cabai Merah Keriting,Cabai Merah Keriting,per_region,local,-0.0833903494885879
+Banten|Cabai Rawit Merah,Cabai Rawit Merah,per_region,local,0.15396068274064545
+DI Yogyakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_region,local,-0.7610136497175043
+DI Yogyakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,per_region,local,0.41492491848531204
+DI Yogyakarta|Cabai Merah Keriting,Cabai Merah Keriting,per_region,local,-0.07556242423418238
+DI Yogyakarta|Cabai Rawit Merah,Cabai Rawit Merah,per_region,local,0.2896504425529913
+DKI Jakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_region,local,0.06965869365371094
+DKI Jakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,per_region,local,-0.1626882454810084
+DKI Jakarta|Cabai Merah Keriting,Cabai Merah Keriting,per_region,local,-0.05020596779977712
+DKI Jakarta|Cabai Rawit Merah,Cabai Rawit Merah,per_region,local,0.08220899193675352
+Jawa Barat|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_region,local,0.05273541140248657
+Jawa Barat|Beras Kualitas Medium I,Beras Kualitas Medium I,per_region,local,0.4109588582725837
+Jawa Barat|Cabai Merah Keriting,Cabai Merah Keriting,per_region,local,0.1271995084205349
+Jawa Barat|Cabai Rawit Merah,Cabai Rawit Merah,per_region,local,0.22276619829600097
+Jawa Tengah|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_region,local,-0.18131350531492366
+Jawa Tengah|Beras Kualitas Medium I,Beras Kualitas Medium I,per_region,local,0.21178735168981655
+Jawa Tengah|Cabai Merah Keriting,Cabai Merah Keriting,per_region,local,-0.081535669597185
+Jawa Tengah|Cabai Rawit Merah,Cabai Rawit Merah,per_region,local,0.28077222027983917
+Jawa Timur|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,per_region,local,0.052154292743200804
+Jawa Timur|Beras Kualitas Medium I,Beras Kualitas Medium I,per_region,local,0.30916594632714517
+Jawa Timur|Cabai Merah Keriting,Cabai Merah Keriting,per_region,local,0.09354169906253476
+Jawa Timur|Cabai Rawit Merah,Cabai Rawit Merah,per_region,local,0.25707884959685573
+Banten|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,local,shared,0.4050568904136499
+Banten|Beras Kualitas Medium I,Beras Kualitas Medium I,local,shared,-0.6031354454033646
+Banten|Cabai Merah Keriting,Cabai Merah Keriting,local,shared,0.3743405549739157
+Banten|Cabai Rawit Merah,Cabai Rawit Merah,local,shared,0.14739904905936477
+DI Yogyakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,local,shared,0.30084238317720663
+DI Yogyakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,local,shared,-0.4089498691163735
+DI Yogyakarta|Cabai Merah Keriting,Cabai Merah Keriting,local,shared,0.14395775076068726
+DI Yogyakarta|Cabai Rawit Merah,Cabai Rawit Merah,local,shared,0.2886932621126606
+DKI Jakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,local,shared,0.44938534308756983
+DKI Jakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,local,shared,-1.0080880850647667
+DKI Jakarta|Cabai Merah Keriting,Cabai Merah Keriting,local,shared,0.39743057817658645
+DKI Jakarta|Cabai Rawit Merah,Cabai Rawit Merah,local,shared,0.06476193605315565
+Jawa Barat|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,local,shared,0.33123054150273346
+Jawa Barat|Beras Kualitas Medium I,Beras Kualitas Medium I,local,shared,-0.06362977993620919
+Jawa Barat|Cabai Merah Keriting,Cabai Merah Keriting,local,shared,0.44330694885750355
+Jawa Barat|Cabai Rawit Merah,Cabai Rawit Merah,local,shared,0.0857293017854729
+Jawa Tengah|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,local,shared,-0.01566418529024293
+Jawa Tengah|Beras Kualitas Medium I,Beras Kualitas Medium I,local,shared,-0.47461811161643536
+Jawa Tengah|Cabai Merah Keriting,Cabai Merah Keriting,local,shared,0.4353003975258865
+Jawa Tengah|Cabai Rawit Merah,Cabai Rawit Merah,local,shared,0.3189068387047313
+Jawa Timur|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,local,shared,0.21671058130664508
+Jawa Timur|Beras Kualitas Medium I,Beras Kualitas Medium I,local,shared,-0.439990844457854
+Jawa Timur|Cabai Merah Keriting,Cabai Merah Keriting,local,shared,0.1523133806554892
+Jawa Timur|Cabai Rawit Merah,Cabai Rawit Merah,local,shared,0.45012696896099574
+Banten|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,local,global,-0.022557193899374047
+Banten|Beras Kualitas Medium I,Beras Kualitas Medium I,local,global,-0.6051493079222983
+Banten|Cabai Merah Keriting,Cabai Merah Keriting,local,global,0.10843943411509918
+Banten|Cabai Rawit Merah,Cabai Rawit Merah,local,global,0.47637950081376434
+DI Yogyakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,local,global,-0.6897120211423424
+DI Yogyakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,local,global,-0.40889741752099945
+DI Yogyakarta|Cabai Merah Keriting,Cabai Merah Keriting,local,global,0.12874234675812962
+DI Yogyakarta|Cabai Rawit Merah,Cabai Rawit Merah,local,global,0.5867145386386786
+DKI Jakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,local,global,0.22852160460652476
+DKI Jakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,local,global,-1.0118916878830924
+DKI Jakarta|Cabai Merah Keriting,Cabai Merah Keriting,local,global,0.180615072537001
+DKI Jakarta|Cabai Rawit Merah,Cabai Rawit Merah,local,global,0.3325275427335199
+Jawa Barat|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,local,global,-0.07731156734496751
+Jawa Barat|Beras Kualitas Medium I,Beras Kualitas Medium I,local,global,0.11652467160232352
+Jawa Barat|Cabai Merah Keriting,Cabai Merah Keriting,local,global,0.24823964051846703
+Jawa Barat|Cabai Rawit Merah,Cabai Rawit Merah,local,global,0.4383912029463016
+Jawa Tengah|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,local,global,-0.4224698018524248
+Jawa Tengah|Beras Kualitas Medium I,Beras Kualitas Medium I,local,global,-0.41393531723155996
+Jawa Tengah|Cabai Merah Keriting,Cabai Merah Keriting,local,global,0.11810121807276755
+Jawa Tengah|Cabai Rawit Merah,Cabai Rawit Merah,local,global,0.7378434950746213
+Jawa Timur|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,local,global,-0.07318591026976216
+Jawa Timur|Beras Kualitas Medium I,Beras Kualitas Medium I,local,global,-0.3879149356635871
+Jawa Timur|Cabai Merah Keriting,Cabai Merah Keriting,local,global,0.26062070027690604
+Jawa Timur|Cabai Rawit Merah,Cabai Rawit Merah,local,global,0.5853103786969894
+Banten|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,local,per_commodity,-0.1672271442403838
+Banten|Beras Kualitas Medium I,Beras Kualitas Medium I,local,per_commodity,-0.6009169239858574
+Banten|Cabai Merah Keriting,Cabai Merah Keriting,local,per_commodity,-0.07278555385773827
+Banten|Cabai Rawit Merah,Cabai Rawit Merah,local,per_commodity,0.31544227666548086
+DI Yogyakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,local,per_commodity,-0.6940153927335284
+DI Yogyakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,local,per_commodity,-0.4023381575382123
+DI Yogyakarta|Cabai Merah Keriting,Cabai Merah Keriting,local,per_commodity,0.07655600744063423
+DI Yogyakarta|Cabai Rawit Merah,Cabai Rawit Merah,local,per_commodity,0.42568548149491114
+DKI Jakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,local,per_commodity,0.11293728008291662
+DKI Jakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,local,per_commodity,-0.9954211340495214
+DKI Jakarta|Cabai Merah Keriting,Cabai Merah Keriting,local,per_commodity,0.0020543389289608997
+DKI Jakarta|Cabai Rawit Merah,Cabai Rawit Merah,local,per_commodity,0.2486349582761047
+Jawa Barat|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,local,per_commodity,-0.15633553349766166
+Jawa Barat|Beras Kualitas Medium I,Beras Kualitas Medium I,local,per_commodity,-0.05770235064207424
+Jawa Barat|Cabai Merah Keriting,Cabai Merah Keriting,local,per_commodity,-0.012334415641283767
+Jawa Barat|Cabai Rawit Merah,Cabai Rawit Merah,local,per_commodity,0.3539605841603602
+Jawa Tengah|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,local,per_commodity,-0.38510427532707525
+Jawa Tengah|Beras Kualitas Medium I,Beras Kualitas Medium I,local,per_commodity,-0.47069943534015213
+Jawa Tengah|Cabai Merah Keriting,Cabai Merah Keriting,local,per_commodity,-0.06625327942280866
+Jawa Tengah|Cabai Rawit Merah,Cabai Rawit Merah,local,per_commodity,0.5103261172738137
+Jawa Timur|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,local,per_commodity,-0.20758477847368142
+Jawa Timur|Beras Kualitas Medium I,Beras Kualitas Medium I,local,per_commodity,-0.4410775401684982
+Jawa Timur|Cabai Merah Keriting,Cabai Merah Keriting,local,per_commodity,-0.010062695914590018
+Jawa Timur|Cabai Rawit Merah,Cabai Rawit Merah,local,per_commodity,0.3496340724198793
+Banten|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,local,per_region,-0.14531835268691823
+Banten|Beras Kualitas Medium I,Beras Kualitas Medium I,local,per_region,-0.5821673843920678
+Banten|Cabai Merah Keriting,Cabai Merah Keriting,local,per_region,0.07783560320091523
+Banten|Cabai Rawit Merah,Cabai Rawit Merah,local,per_region,0.3810010544596544
+DI Yogyakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,local,per_region,-0.6437362939731628
+DI Yogyakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,local,per_region,-0.3731638937799729
+DI Yogyakarta|Cabai Merah Keriting,Cabai Merah Keriting,local,per_region,0.13285075961084275
+DI Yogyakarta|Cabai Rawit Merah,Cabai Rawit Merah,local,per_region,0.491700567484354
+DKI Jakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,local,per_region,0.13172038907904088
+DKI Jakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,local,per_region,-0.9546618013373726
+DKI Jakarta|Cabai Merah Keriting,Cabai Merah Keriting,local,per_region,0.03443011190223467
+DKI Jakarta|Cabai Rawit Merah,Cabai Rawit Merah,local,per_region,0.40337235042278213
+Jawa Barat|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,local,per_region,-0.1101318117413778
+Jawa Barat|Beras Kualitas Medium I,Beras Kualitas Medium I,local,per_region,-0.04742567956306294
+Jawa Barat|Cabai Merah Keriting,Cabai Merah Keriting,local,per_region,0.029346667646796033
+Jawa Barat|Cabai Rawit Merah,Cabai Rawit Merah,local,per_region,0.37958942447865585
+Jawa Tengah|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,local,per_region,-0.44599913725053897
+Jawa Tengah|Beras Kualitas Medium I,Beras Kualitas Medium I,local,per_region,-0.45468126309081536
+Jawa Tengah|Cabai Merah Keriting,Cabai Merah Keriting,local,per_region,0.11441122815628739
+Jawa Tengah|Cabai Rawit Merah,Cabai Rawit Merah,local,per_region,0.658293562597493
+Jawa Timur|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,local,per_region,-0.21860510643932402
+Jawa Timur|Beras Kualitas Medium I,Beras Kualitas Medium I,local,per_region,-0.4149783754835292
+Jawa Timur|Cabai Merah Keriting,Cabai Merah Keriting,local,per_region,0.058163869872578745
+Jawa Timur|Cabai Rawit Merah,Cabai Rawit Merah,local,per_region,0.3963638294575961
+Banten|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,local,local,0.0671874061234284
+Banten|Beras Kualitas Medium I,Beras Kualitas Medium I,local,local,0.2626122671648824
+Banten|Cabai Merah Keriting,Cabai Merah Keriting,local,local,0.6993232070441757
+Banten|Cabai Rawit Merah,Cabai Rawit Merah,local,local,0.2562692412021366
+DI Yogyakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,local,local,-0.5167469177116762
+DI Yogyakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,local,local,-0.3980403936766935
+DI Yogyakarta|Cabai Merah Keriting,Cabai Merah Keriting,local,local,0.01597779803561652
+DI Yogyakarta|Cabai Rawit Merah,Cabai Rawit Merah,local,local,0.5620689953807833
+DKI Jakarta|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,local,local,0.2777825042941698
+DKI Jakarta|Beras Kualitas Medium I,Beras Kualitas Medium I,local,local,1.2110633674663256
+DKI Jakarta|Cabai Merah Keriting,Cabai Merah Keriting,local,local,-0.025842243955997417
+DKI Jakarta|Cabai Rawit Merah,Cabai Rawit Merah,local,local,0.20589426271964406
+Jawa Barat|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,local,local,-0.03824270645215548
+Jawa Barat|Beras Kualitas Medium I,Beras Kualitas Medium I,local,local,0.4899524214651042
+Jawa Barat|Cabai Merah Keriting,Cabai Merah Keriting,local,local,0.22458212822461662
+Jawa Barat|Cabai Rawit Merah,Cabai Rawit Merah,local,local,0.4580206699397342
+Jawa Tengah|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,local,local,-0.19218931729056044
+Jawa Tengah|Beras Kualitas Medium I,Beras Kualitas Medium I,local,local,-0.2215085191357114
+Jawa Tengah|Cabai Merah Keriting,Cabai Merah Keriting,local,local,0.11910074254694099
+Jawa Tengah|Cabai Rawit Merah,Cabai Rawit Merah,local,local,0.345560542747665
+Jawa Timur|Bawang Merah Ukuran Sedang,Bawang Merah Ukuran Sedang,local,local,0.17321337732486405
+Jawa Timur|Beras Kualitas Medium I,Beras Kualitas Medium I,local,local,-0.15514214098247583
+Jawa Timur|Cabai Merah Keriting,Cabai Merah Keriting,local,local,0.12040108910491018
+Jawa Timur|Cabai Rawit Merah,Cabai Rawit Merah,local,local,0.6195646123131242

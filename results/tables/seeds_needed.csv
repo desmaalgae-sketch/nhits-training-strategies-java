@@ -1,0 +1,11 @@
+condition,n_seeds,p_lrt_strategy,best
+K2_original_tuning,1,0.008546353603139259,per_commodity
+K2_original_tuning,2,4.0034127496653504e-05,per_commodity
+K2_original_tuning,3,4.058152064890059e-05,per_commodity
+K2_original_tuning,4,5.542389852524575e-05,per_commodity
+K2_original_tuning,5,4.9024406428322695e-05,per_commodity
+K4_equal_retuning,1,0.8887084052321477,per_commodity
+K4_equal_retuning,2,0.9498014557499708,per_region
+K4_equal_retuning,3,0.9237392492134022,per_commodity
+K4_equal_retuning,4,0.32354413318163283,per_region
+K4_equal_retuning,5,0.1745946245527076,per_region

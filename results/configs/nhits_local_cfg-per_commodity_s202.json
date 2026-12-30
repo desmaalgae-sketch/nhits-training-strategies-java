@@ -1,0 +1,17 @@
+{
+ "nama": "silang_lokal_cfg_per_komoditas_s202",
+ "strategi": "lokal",
+ "seed": 202,
+ "scaler": "identity",
+ "val_size": 0,
+ "hp": {
+  "input_size": 30,
+  "learning_rate": 0.0008706201830701734,
+  "max_steps": 500
+ },
+ "detik_latih": 1456.4574241638184,
+ "detik_ramal": 8.581886529922485,
+ "mase": 0.9578587283909771,
+ "selesai": "2026-12-22 17:27:23",
+ "konfigurasi": "cfg_per_komoditas"
+}

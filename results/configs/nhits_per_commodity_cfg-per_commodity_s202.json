@@ -1,0 +1,17 @@
+{
+ "nama": "silang_per_komoditas_cfg_per_komoditas_s202",
+ "strategi": "per_komoditas",
+ "seed": 202,
+ "scaler": "identity",
+ "val_size": 0,
+ "hp": {
+  "input_size": 30,
+  "learning_rate": 0.0008706201830701734,
+  "max_steps": 500
+ },
+ "detik_latih": 220.25588035583496,
+ "detik_ramal": 1.4730937480926514,
+ "mase": 0.9259470738052364,
+ "selesai": "2026-12-21 06:03:44",
+ "konfigurasi": "cfg_per_komoditas"
+}

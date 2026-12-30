@@ -1,0 +1,27 @@
+{
+ "shared": {
+  "input_size": 120,
+  "learning_rate": 0.0004844219648695,
+  "max_steps": 1000
+ },
+ "tuned_global": {
+  "input_size": 30,
+  "learning_rate": 0.0053670157102147335,
+  "max_steps": 1000
+ },
+ "tuned_per_commodity": {
+  "input_size": 30,
+  "learning_rate": 0.0008706201830701734,
+  "max_steps": 500
+ },
+ "tuned_per_region": {
+  "input_size": 30,
+  "learning_rate": 0.0003330586354058584,
+  "max_steps": 1000
+ },
+ "tuned_local": {
+  "input_size": 90,
+  "learning_rate": 0.007568292060167619,
+  "max_steps": 2000
+ }
+}

@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# Optuna study databases (the trial histories are kept as CSV in results/configs/)
+*.db
+
+# Price data are not redistributed; see data/README.md
+data/*.parquet
+data/*.csv

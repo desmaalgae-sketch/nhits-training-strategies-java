@@ -1,0 +1,17 @@
+{
+ "nama": "skala_log_global_lr_s42",
+ "strategi": "global",
+ "seed": 42,
+ "scaler": "log",
+ "val_size": 0,
+ "hp": {
+  "input_size": 30,
+  "learning_rate": 0.003,
+  "max_steps": 1000
+ },
+ "detik_latih": 123.05340313911438,
+ "detik_ramal": 0.5277750492095947,
+ "mase": 1.0577733124552777,
+ "selesai": "2026-12-23 02:25:17",
+ "varian": "lr"
+}

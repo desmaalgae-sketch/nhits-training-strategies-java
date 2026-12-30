@@ -1,0 +1,17 @@
+{
+ "nama": "skala_standard_global_sendiri_s404",
+ "strategi": "global",
+ "seed": 404,
+ "scaler": "standard",
+ "val_size": 0,
+ "hp": {
+  "input_size": 30,
+  "learning_rate": 0.0053670157102147335,
+  "max_steps": 1000
+ },
+ "detik_latih": 122.68174362182617,
+ "detik_ramal": 0.5426478385925293,
+ "mase": 1.0542105058703473,
+ "selesai": "2026-12-23 07:54:00",
+ "varian": "sendiri"
+}

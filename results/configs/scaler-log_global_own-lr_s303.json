@@ -1,0 +1,17 @@
+{
+ "nama": "skala_log_global_sendiri_s303",
+ "strategi": "global",
+ "seed": 303,
+ "scaler": "log",
+ "val_size": 0,
+ "hp": {
+  "input_size": 30,
+  "learning_rate": 0.0053670157102147335,
+  "max_steps": 1000
+ },
+ "detik_latih": 121.57448554039001,
+ "detik_ramal": 0.5228009223937988,
+ "mase": 0.9307505965769813,
+ "selesai": "2026-12-23 07:19:44",
+ "varian": "sendiri"
+}

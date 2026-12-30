@@ -1,0 +1,17 @@
+{
+ "nama": "silang_per_wilayah_cfg_per_komoditas_s202",
+ "strategi": "per_wilayah",
+ "seed": 202,
+ "scaler": "identity",
+ "val_size": 0,
+ "hp": {
+  "input_size": 30,
+  "learning_rate": 0.0008706201830701734,
+  "max_steps": 500
+ },
+ "detik_latih": 419.4206471443176,
+ "detik_ramal": 2.636528253555298,
+ "mase": 0.9718526552725524,
+ "selesai": "2026-12-22 17:02:56",
+ "konfigurasi": "cfg_per_komoditas"
+}

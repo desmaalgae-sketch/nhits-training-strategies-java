@@ -1,0 +1,17 @@
+{
+ "nama": "skala_standard_global_sendiri_s202",
+ "strategi": "global",
+ "seed": 202,
+ "scaler": "standard",
+ "val_size": 0,
+ "hp": {
+  "input_size": 30,
+  "learning_rate": 0.0053670157102147335,
+  "max_steps": 1000
+ },
+ "detik_latih": 119.0026707649231,
+ "detik_ramal": 0.5379853248596191,
+ "mase": 1.0132466834234073,
+ "selesai": "2026-12-23 05:37:19",
+ "varian": "sendiri"
+}

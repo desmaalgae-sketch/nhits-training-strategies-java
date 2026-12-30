@@ -1,0 +1,17 @@
+{
+ "nama": "silang_per_komoditas_cfg_per_komoditas_s303",
+ "strategi": "per_komoditas",
+ "seed": 303,
+ "scaler": "identity",
+ "val_size": 0,
+ "hp": {
+  "input_size": 30,
+  "learning_rate": 0.0008706201830701734,
+  "max_steps": 500
+ },
+ "detik_latih": 368.80215525627136,
+ "detik_ramal": 2.096174955368042,
+ "mase": 0.9129885532010059,
+ "selesai": "2026-12-22 00:46:05",
+ "konfigurasi": "cfg_per_komoditas"
+}

@@ -1,0 +1,11 @@
+repository_name,internal_strategy,seed,test_mase_logged,wall_seconds_21_refits
+expanding_global_s42,global,42,0.977,2638
+expanding_per_commodity_s42,per_komoditas,42,0.8971,4763
+expanding_global_s101,global,101,1.0424,2537
+expanding_per_commodity_s101,per_komoditas,101,0.9197,4678
+expanding_global_s202,global,202,0.9748,2529
+expanding_per_commodity_s202,per_komoditas,202,0.9085,4803
+expanding_global_s303,global,303,0.9677,2535
+expanding_per_commodity_s303,per_komoditas,303,0.9231,4668
+expanding_global_s404,global,404,1.0387,2584
+expanding_per_commodity_s404,per_komoditas,404,0.9225,5219

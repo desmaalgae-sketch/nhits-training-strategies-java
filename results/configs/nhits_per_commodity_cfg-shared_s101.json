@@ -1,0 +1,17 @@
+{
+ "nama": "silang_per_komoditas_bersama_s101",
+ "strategi": "per_komoditas",
+ "seed": 101,
+ "scaler": "identity",
+ "val_size": 0,
+ "hp": {
+  "input_size": 120,
+  "learning_rate": 0.0004844219648695,
+  "max_steps": 1000
+ },
+ "detik_latih": 558.1520028114319,
+ "detik_ramal": 1.5813610553741455,
+ "mase": 1.0703891863445925,
+ "selesai": "2026-12-21 02:55:49",
+ "konfigurasi": "bersama"
+}

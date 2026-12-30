@@ -1,0 +1,17 @@
+{
+ "nama": "silang_per_komoditas_cfg_lokal_s42",
+ "strategi": "per_komoditas",
+ "seed": 42,
+ "scaler": "identity",
+ "val_size": 0,
+ "hp": {
+  "input_size": 90,
+  "learning_rate": 0.007568292060167619,
+  "max_steps": 2000
+ },
+ "detik_latih": 1015.0557463169098,
+ "detik_ramal": 1.5207178592681885,
+ "mase": 0.9635290209722452,
+ "selesai": "2026-12-22 14:14:29",
+ "konfigurasi": "cfg_lokal"
+}

@@ -1,0 +1,17 @@
+{
+ "nama": "skala_standard_per_wilayah_sendiri_s404",
+ "strategi": "per_wilayah",
+ "seed": 404,
+ "scaler": "standard",
+ "val_size": 0,
+ "hp": {
+  "input_size": 30,
+  "learning_rate": 0.0003330586354058584,
+  "max_steps": 1000
+ },
+ "detik_latih": 683.5533862113953,
+ "detik_ramal": 2.1532418727874756,
+ "mase": 1.1769965751010616,
+ "selesai": "2026-12-23 08:15:20",
+ "varian": "sendiri"
+}

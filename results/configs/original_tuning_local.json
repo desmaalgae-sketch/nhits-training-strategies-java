@@ -1,0 +1,28 @@
+{
+  "strategi": "lokal",
+  "input_size": 90,
+  "learning_rate": 0.007568292060167619,
+  "max_steps": 2000,
+  "random_seed": 42,
+  "scaler_type": "identity",
+  "trial_terbaik": 7,
+  "mase_validasi": 0.9791814363055108,
+  "mape_validasi": 6.73810279275946,
+  "mase_validasi_per_komoditas": {
+    "Bawang Merah Ukuran Sedang": 1.078195937245443,
+    "Beras Kualitas Medium I": 0.41717075583419366,
+    "Cabai Merah Keriting": 1.2644332082302705,
+    "Cabai Rawit Merah": 1.1569258439121353
+  },
+  "mase_validasi_konfigurasi_lama": 1.2785358003073435,
+  "konfigurasi_lama": {
+    "input_size": 120,
+    "learning_rate": 0.0004844219648695,
+    "max_steps": 1000
+  },
+  "n_trial_complete": 11,
+  "n_trial_pruned": 9,
+  "n_trial_fail": 0,
+  "durasi_tuning_detik": 44821.9,
+  "dicatat": "2026-11-06 06:31:54"
+}

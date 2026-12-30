@@ -1,0 +1,17 @@
+{
+ "nama": "silang_per_komoditas_cfg_global_s404",
+ "strategi": "per_komoditas",
+ "seed": 404,
+ "scaler": "identity",
+ "val_size": 0,
+ "hp": {
+  "input_size": 30,
+  "learning_rate": 0.0053670157102147335,
+  "max_steps": 1000
+ },
+ "detik_latih": 467.89468812942505,
+ "detik_ramal": 1.8020601272583008,
+ "mase": 0.9831549672862474,
+ "selesai": "2026-12-22 11:29:22",
+ "konfigurasi": "cfg_global"
+}

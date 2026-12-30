@@ -1,0 +1,17 @@
+{
+ "nama": "silang_global_cfg_global_s404",
+ "strategi": "global",
+ "seed": 404,
+ "scaler": "identity",
+ "val_size": 0,
+ "hp": {
+  "input_size": 30,
+  "learning_rate": 0.0053670157102147335,
+  "max_steps": 1000
+ },
+ "detik_latih": 120.34675717353821,
+ "detik_ramal": 0.5339932441711426,
+ "mase": 1.1422151857260887,
+ "selesai": "2026-12-22 04:04:00",
+ "konfigurasi": "cfg_global"
+}

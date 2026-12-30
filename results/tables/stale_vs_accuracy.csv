@@ -1,0 +1,25 @@
+unique_id,mase,relmae,province,commodity,train,test
+Banten|Bawang Merah Ukuran Sedang,0.8422965606144611,0.9154942933031218,Banten,Bawang Merah Ukuran Sedang,18.3,57.6
+Banten|Beras Kualitas Medium I,0.5776811970545761,1.058329076530615,Banten,Beras Kualitas Medium I,95.2,96.7
+Banten|Cabai Merah Keriting,0.8115585613848916,0.9521397428364768,Banten,Cabai Merah Keriting,6.5,23.8
+Banten|Cabai Rawit Merah,1.0376057472725244,1.0103214020551883,Banten,Cabai Rawit Merah,5.8,18.6
+DI Yogyakarta|Bawang Merah Ukuran Sedang,0.4879485369003763,1.1090567831873905,DI Yogyakarta,Bawang Merah Ukuran Sedang,73.4,89.5
+DI Yogyakarta|Beras Kualitas Medium I,0.7044204808163294,1.0610291200000042,DI Yogyakarta,Beras Kualitas Medium I,97.2,98.1
+DI Yogyakarta|Cabai Merah Keriting,0.8692551932514883,1.0429821510025519,DI Yogyakarta,Cabai Merah Keriting,49.1,57.1
+DI Yogyakarta|Cabai Rawit Merah,1.2346977059873194,0.9992571589497364,DI Yogyakarta,Cabai Rawit Merah,41.5,42.9
+DKI Jakarta|Bawang Merah Ukuran Sedang,1.116045610338401,1.0408789418496753,DKI Jakarta,Bawang Merah Ukuran Sedang,63.5,68.6
+DKI Jakarta|Beras Kualitas Medium I,0.3960461882039525,1.08978278947369,DKI Jakarta,Beras Kualitas Medium I,91.5,98.1
+DKI Jakarta|Cabai Merah Keriting,0.884980643274082,0.9322704553590684,DKI Jakarta,Cabai Merah Keriting,50.6,54.3
+DKI Jakarta|Cabai Rawit Merah,1.0875866080822125,1.0750526854876175,DKI Jakarta,Cabai Rawit Merah,44.4,45.2
+Jawa Barat|Bawang Merah Ukuran Sedang,0.8791232499589373,0.8440156931970959,Jawa Barat,Bawang Merah Ukuran Sedang,11.4,15.7
+Jawa Barat|Beras Kualitas Medium I,0.9643773341302089,1.032251750000001,Jawa Barat,Beras Kualitas Medium I,89.3,86.7
+Jawa Barat|Cabai Merah Keriting,0.9704918009701394,0.8558160444480449,Jawa Barat,Cabai Merah Keriting,5.6,9.0
+Jawa Barat|Cabai Rawit Merah,1.187762181894394,0.9233678513390989,Jawa Barat,Cabai Rawit Merah,6.2,8.6
+Jawa Tengah|Bawang Merah Ukuran Sedang,0.6746155774496451,0.8196404374360723,Jawa Tengah,Bawang Merah Ukuran Sedang,8.5,14.3
+Jawa Tengah|Beras Kualitas Medium I,0.6368298091023598,1.0261995284552856,Jawa Tengah,Beras Kualitas Medium I,79.4,85.2
+Jawa Tengah|Cabai Merah Keriting,0.782658980359846,0.9286691466551076,Jawa Tengah,Cabai Merah Keriting,3.9,6.7
+Jawa Tengah|Cabai Rawit Merah,1.3010896096666282,1.040500779176082,Jawa Tengah,Cabai Rawit Merah,3.3,7.6
+Jawa Timur|Bawang Merah Ukuran Sedang,0.8368864157943033,0.8784750926512752,Jawa Timur,Bawang Merah Ukuran Sedang,10.0,18.1
+Jawa Timur|Beras Kualitas Medium I,0.6642956387643698,1.0418664492753638,Jawa Timur,Beras Kualitas Medium I,80.1,85.7
+Jawa Timur|Cabai Merah Keriting,0.8670634709393538,0.8942409458321439,Jawa Timur,Cabai Merah Keriting,6.3,11.0
+Jawa Timur|Cabai Rawit Merah,1.2440895676043753,1.0401376062115237,Jawa Timur,Cabai Rawit Merah,4.5,6.2

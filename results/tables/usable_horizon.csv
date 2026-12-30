@@ -1,0 +1,161 @@
+commodity,h,relmae,strategy
+Bawang Merah Ukuran Sedang,1,1.0998369052631576,global
+Bawang Merah Ukuran Sedang,2,1.0448938703832753,global
+Bawang Merah Ukuran Sedang,3,0.9581484230642505,global
+Bawang Merah Ukuran Sedang,4,0.9615802703009655,global
+Bawang Merah Ukuran Sedang,5,0.954264444672657,global
+Bawang Merah Ukuran Sedang,6,0.9462918914111865,global
+Bawang Merah Ukuran Sedang,7,0.952514339673305,global
+Bawang Merah Ukuran Sedang,8,0.9167405979976244,global
+Bawang Merah Ukuran Sedang,9,0.9202110302278717,global
+Bawang Merah Ukuran Sedang,10,0.9266841463560335,global
+Beras Kualitas Medium I,1,1.224673529411765,global
+Beras Kualitas Medium I,2,1.1788448235294213,global
+Beras Kualitas Medium I,3,1.1155055428571414,global
+Beras Kualitas Medium I,4,1.139852695652168,global
+Beras Kualitas Medium I,5,1.1916774285714269,global
+Beras Kualitas Medium I,6,1.2489726545454547,global
+Beras Kualitas Medium I,7,1.249419774193547,global
+Beras Kualitas Medium I,8,1.1762465102040807,global
+Beras Kualitas Medium I,9,1.1450447241379307,global
+Beras Kualitas Medium I,10,1.1565215892857148,global
+Cabai Merah Keriting,1,0.9094213468131869,global
+Cabai Merah Keriting,2,0.913337017732402,global
+Cabai Merah Keriting,3,0.8640995266439909,global
+Cabai Merah Keriting,4,0.8691997423153928,global
+Cabai Merah Keriting,5,0.8465384314291606,global
+Cabai Merah Keriting,6,0.8680172279826264,global
+Cabai Merah Keriting,7,0.8758683382710244,global
+Cabai Merah Keriting,8,0.9100423453276781,global
+Cabai Merah Keriting,9,0.9202644975195916,global
+Cabai Merah Keriting,10,0.9481948274873652,global
+Cabai Rawit Merah,1,1.0160366016140867,global
+Cabai Rawit Merah,2,1.060567088156723,global
+Cabai Rawit Merah,3,0.9483517581863979,global
+Cabai Rawit Merah,4,1.0132792264163686,global
+Cabai Rawit Merah,5,1.020104510915315,global
+Cabai Rawit Merah,6,1.0050207590174596,global
+Cabai Rawit Merah,7,1.0140391999999998,global
+Cabai Rawit Merah,8,1.0431335527568342,global
+Cabai Rawit Merah,9,1.0388569531575147,global
+Cabai Rawit Merah,10,1.016748865661333,global
+Bawang Merah Ukuran Sedang,1,1.0700016421052634,per_commodity
+Bawang Merah Ukuran Sedang,2,1.0193340794425088,per_commodity
+Bawang Merah Ukuran Sedang,3,0.928565796375618,per_commodity
+Bawang Merah Ukuran Sedang,4,0.9289363520726859,per_commodity
+Bawang Merah Ukuran Sedang,5,0.9252406911424903,per_commodity
+Bawang Merah Ukuran Sedang,6,0.9180191846477884,per_commodity
+Bawang Merah Ukuran Sedang,7,0.928361101812486,per_commodity
+Bawang Merah Ukuran Sedang,8,0.8747137098252163,per_commodity
+Bawang Merah Ukuran Sedang,9,0.8763300325530926,per_commodity
+Bawang Merah Ukuran Sedang,10,0.8818494898446833,per_commodity
+Beras Kualitas Medium I,1,1.0001049411764826,per_commodity
+Beras Kualitas Medium I,2,1.0001435294117798,per_commodity
+Beras Kualitas Medium I,3,1.000127485714294,per_commodity
+Beras Kualitas Medium I,4,1.0001350434782672,per_commodity
+Beras Kualitas Medium I,5,1.0001142857142893,per_commodity
+Beras Kualitas Medium I,6,1.0001057818181867,per_commodity
+Beras Kualitas Medium I,7,1.0000555483870994,per_commodity
+Beras Kualitas Medium I,8,1.0000418367346957,per_commodity
+Beras Kualitas Medium I,9,1.00006127586207,per_commodity
+Beras Kualitas Medium I,10,1.000073750000002,per_commodity
+Cabai Merah Keriting,1,0.9161376386813185,per_commodity
+Cabai Merah Keriting,2,0.9215119172487909,per_commodity
+Cabai Merah Keriting,3,0.8619164438775511,per_commodity
+Cabai Merah Keriting,4,0.8740574354021906,per_commodity
+Cabai Merah Keriting,5,0.858551590843473,per_commodity
+Cabai Merah Keriting,6,0.8963168206265594,per_commodity
+Cabai Merah Keriting,7,0.9201231908456775,per_commodity
+Cabai Merah Keriting,8,0.952570922150773,per_commodity
+Cabai Merah Keriting,9,0.9647549655618664,per_commodity
+Cabai Merah Keriting,10,0.9804576284227201,per_commodity
+Cabai Rawit Merah,1,1.0069390530692102,per_commodity
+Cabai Rawit Merah,2,1.0672169136242209,per_commodity
+Cabai Rawit Merah,3,0.9317525279596979,per_commodity
+Cabai Rawit Merah,4,1.0026795211020327,per_commodity
+Cabai Rawit Merah,5,1.0241271927717603,per_commodity
+Cabai Rawit Merah,6,1.0119910208614737,per_commodity
+Cabai Rawit Merah,7,1.0262422011182795,per_commodity
+Cabai Rawit Merah,8,1.0693892353312835,per_commodity
+Cabai Rawit Merah,9,1.060958805452924,per_commodity
+Cabai Rawit Merah,10,1.0331433367867695,per_commodity
+Bawang Merah Ukuran Sedang,1,0.983414005263158,per_region
+Bawang Merah Ukuran Sedang,2,0.9802379344947737,per_region
+Bawang Merah Ukuran Sedang,3,0.9799426095551895,per_region
+Bawang Merah Ukuran Sedang,4,0.9718510698466781,per_region
+Bawang Merah Ukuran Sedang,5,0.9669073293966624,per_region
+Bawang Merah Ukuran Sedang,6,0.9628645616662767,per_region
+Bawang Merah Ukuran Sedang,7,0.9646502224211232,per_region
+Bawang Merah Ukuran Sedang,8,0.9666140926522994,per_region
+Bawang Merah Ukuran Sedang,9,0.9688967329096265,per_region
+Bawang Merah Ukuran Sedang,10,0.969772483273596,per_region
+Beras Kualitas Medium I,1,1.0286249411764832,per_region
+Beras Kualitas Medium I,2,1.0260629411764899,per_region
+Beras Kualitas Medium I,3,1.0113020571428626,per_region
+Beras Kualitas Medium I,4,1.0101560869565258,per_region
+Beras Kualitas Medium I,5,1.0101032653061277,per_region
+Beras Kualitas Medium I,6,1.010100436363642,per_region
+Beras Kualitas Medium I,7,1.0078796774193606,per_region
+Beras Kualitas Medium I,8,1.0061951428571443,per_region
+Beras Kualitas Medium I,9,1.0042917068965524,per_region
+Beras Kualitas Medium I,10,1.0038252678571442,per_region
+Cabai Merah Keriting,1,1.016259555164835,per_region
+Cabai Merah Keriting,2,0.9993100666308435,per_region
+Cabai Merah Keriting,3,0.9860310725623583,per_region
+Cabai Merah Keriting,4,0.9721461726533979,per_region
+Cabai Merah Keriting,5,0.96771249082285,per_region
+Cabai Merah Keriting,6,0.9634286535440347,per_region
+Cabai Merah Keriting,7,0.966059808448938,per_region
+Cabai Merah Keriting,8,0.977354849363798,per_region
+Cabai Merah Keriting,9,0.9733153816953052,per_region
+Cabai Merah Keriting,10,0.9772122202609943,per_region
+Cabai Rawit Merah,1,1.0162852560528246,per_region
+Cabai Rawit Merah,2,0.9738280463045415,per_region
+Cabai Rawit Merah,3,0.9321765894206548,per_region
+Cabai Rawit Merah,4,0.9455968592072389,per_region
+Cabai Rawit Merah,5,0.9277665604130422,per_region
+Cabai Rawit Merah,6,0.9085600456250938,per_region
+Cabai Rawit Merah,7,0.9035677766881718,per_region
+Cabai Rawit Merah,8,0.9414544118613369,per_region
+Cabai Rawit Merah,9,0.9725935456746083,per_region
+Cabai Rawit Merah,10,0.899210091247458,per_region
+Bawang Merah Ukuran Sedang,1,0.995062721052632,local
+Bawang Merah Ukuran Sedang,2,0.9255953505226481,local
+Bawang Merah Ukuran Sedang,3,0.8881857199341022,local
+Bawang Merah Ukuran Sedang,4,0.8894456592844973,local
+Bawang Merah Ukuran Sedang,5,0.8836788754813862,local
+Bawang Merah Ukuran Sedang,6,0.876824046805523,local
+Bawang Merah Ukuran Sedang,7,0.8754221642425599,local
+Bawang Merah Ukuran Sedang,8,0.8597441696928559,local
+Bawang Merah Ukuran Sedang,9,0.8738800514648893,local
+Bawang Merah Ukuran Sedang,10,0.8845549952210274,local
+Beras Kualitas Medium I,1,1.0004956470588309,local
+Beras Kualitas Medium I,2,1.0003090588235428,local
+Beras Kualitas Medium I,3,1.0005540571428624,local
+Beras Kualitas Medium I,4,1.000221652173916,local
+Beras Kualitas Medium I,5,1.0004968163265338,local
+Beras Kualitas Medium I,6,1.0004790181818213,local
+Beras Kualitas Medium I,7,1.0003020967741965,local
+Beras Kualitas Medium I,8,1.0001441632653079,local
+Beras Kualitas Medium I,9,1.0002344137931045,local
+Beras Kualitas Medium I,10,1.0002505535714292,local
+Cabai Merah Keriting,1,0.9013162162637363,local
+Cabai Merah Keriting,2,0.9416476034390113,local
+Cabai Merah Keriting,3,0.8864266598639455,local
+Cabai Merah Keriting,4,0.888809966317277,local
+Cabai Merah Keriting,5,0.8680981699319447,local
+Cabai Merah Keriting,6,0.8893687056649108,local
+Cabai Merah Keriting,7,0.9182794281683516,local
+Cabai Merah Keriting,8,0.9508600673142701,local
+Cabai Merah Keriting,9,0.9831600092026745,local
+Cabai Merah Keriting,10,1.0100535825601569,local
+Cabai Rawit Merah,1,1.0369365321594521,local
+Cabai Rawit Merah,2,1.1081749943603443,local
+Cabai Rawit Merah,3,0.9613819217464317,local
+Cabai Rawit Merah,4,1.0601575009791344,local
+Cabai Rawit Merah,5,1.081923001290757,local
+Cabai Rawit Merah,6,1.067681140627345,local
+Cabai Rawit Merah,7,1.0736998098924733,local
+Cabai Rawit Merah,8,1.1064561533212585,local
+Cabai Rawit Merah,9,1.1180004978978215,local
+Cabai Rawit Merah,10,1.092958049652738,local

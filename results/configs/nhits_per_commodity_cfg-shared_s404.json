@@ -1,0 +1,17 @@
+{
+ "nama": "silang_per_komoditas_bersama_s404",
+ "strategi": "per_komoditas",
+ "seed": 404,
+ "scaler": "identity",
+ "val_size": 0,
+ "hp": {
+  "input_size": 120,
+  "learning_rate": 0.0004844219648695,
+  "max_steps": 1000
+ },
+ "detik_latih": 511.76381611824036,
+ "detik_ramal": 1.5046923160552979,
+ "mase": 1.0509789696625231,
+ "selesai": "2026-12-22 04:12:34",
+ "konfigurasi": "bersama"
+}

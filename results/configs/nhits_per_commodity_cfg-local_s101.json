@@ -1,0 +1,17 @@
+{
+ "nama": "silang_per_komoditas_cfg_lokal_s101",
+ "strategi": "per_komoditas",
+ "seed": 101,
+ "scaler": "identity",
+ "val_size": 0,
+ "hp": {
+  "input_size": 90,
+  "learning_rate": 0.007568292060167619,
+  "max_steps": 2000
+ },
+ "detik_latih": 1017.6680173873901,
+ "detik_ramal": 1.5237774848937988,
+ "mase": 1.0688630284506797,
+ "selesai": "2026-12-22 16:26:41",
+ "konfigurasi": "cfg_lokal"
+}

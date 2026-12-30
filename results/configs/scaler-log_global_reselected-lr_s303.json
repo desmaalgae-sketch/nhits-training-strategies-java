@@ -1,0 +1,17 @@
+{
+ "nama": "skala_log_global_lr_s303",
+ "strategi": "global",
+ "seed": 303,
+ "scaler": "log",
+ "val_size": 0,
+ "hp": {
+  "input_size": 30,
+  "learning_rate": 0.003,
+  "max_steps": 1000
+ },
+ "detik_latih": 120.72086071968079,
+ "detik_ramal": 0.5355825424194336,
+ "mase": 0.9605323657369511,
+ "selesai": "2026-12-23 07:21:46",
+ "varian": "lr"
+}

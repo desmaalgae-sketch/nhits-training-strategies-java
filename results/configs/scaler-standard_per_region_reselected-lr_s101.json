@@ -1,0 +1,17 @@
+{
+ "nama": "skala_standard_per_wilayah_lr_s101",
+ "strategi": "per_wilayah",
+ "seed": 101,
+ "scaler": "standard",
+ "val_size": 0,
+ "hp": {
+  "input_size": 30,
+  "learning_rate": 0.0001,
+  "max_steps": 1000
+ },
+ "detik_latih": 681.4529800415039,
+ "detik_ramal": 2.1507511138916016,
+ "mase": 1.050154624002359,
+ "selesai": "2026-12-23 05:01:05",
+ "varian": "lr"
+}
