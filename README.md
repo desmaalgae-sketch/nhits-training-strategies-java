@@ -7,10 +7,9 @@
 
 Reproducibility package for the manuscript:
 
-> **Global, grouped, and local training strategies for N-HiTS in daily food price forecasting: a designed experiment in Java, Indonesia**
-> Algae Desma Fridasary, Ratna Nur Mustika Sanusi
+> **Global, grouped, and local training strategies for N-HiTS in daily food price forecasting: a designed experiment in Java, Indonesia**<br>
+> Algae Desma Fridasary, Ratna Nur Mustika Sanusi<br>
 > Mathematics Study Program, Department of Mathematics, Faculty of Mathematics and Natural Sciences, Universitas Negeri Semarang, Indonesia
-> *JUTI: Jurnal Ilmiah Teknologi Informasi* (manuscript 2081, under review)
 
 ---
 
